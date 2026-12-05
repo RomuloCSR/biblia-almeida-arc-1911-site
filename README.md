@@ -39,7 +39,7 @@ Também há versões para o terminal (Windows, Linux, macOS e Android/Termux) no
 
 ## Achou um erro?
 
-Avise pelo GitHub, na aba [Issues](https://github.com/RomuloCSR/biblia-almeida-arc-1911/issues). Diga o livro, o capítulo, o versículo e o que está errado.
+Avise pelo GitHub, na aba [Issues](https://github.com/RomuloCSR/biblia-almeida-arc-1911-site/issues). Diga o livro, o capítulo, o versículo e o que está errado.
 
 ## Licença
 
