@@ -1,0 +1,5492 @@
+[
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 1,
+  "texto": "Provérbios de Salomão, filho de Davi, rei de Israel;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 2,
+  "texto": "Para se conhecer a sabedoria e a instrução; para se entenderem as palavras da prudência;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 3,
+  "texto": "Para se receber a instrução do entendimento, a justiça, o juízo, e a equidade;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 4,
+  "texto": "Para dar aos símplices prudência, e aos moços conhecimento e bom siso;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 5,
+  "texto": "Para o sábio ouvir e crescer em doutrina, e o entendido adquirir sábios conselhos;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 6,
+  "texto": "Para entender provérbios e a sua declaração: como também as palavras dos sábios, e as suas adivinhações."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 7,
+  "texto": "O temor do Senhor é o princípio da ciência: os loucos desprezam a sabedoria e a instrução."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 8,
+  "texto": "Filho meu, ouve a instrução de teu pai, e não deixes a doutrina de tua mãe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 9,
+  "texto": "Porque diadema de graça serão para a tua cabeça, e colares para o teu pescoço."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 10,
+  "texto": "Filho meu, se os pecadores te atraírem com afagos, não consintas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 11,
+  "texto": "Se disserem: Vem conosco; espiemos o sangue; espreitemos o inocente sem razão;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 12,
+  "texto": "Traguemo-los vivos, como a sepultura; e inteiros, como os que descem à cova;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 13,
+  "texto": "Acharemos toda a sorte de fazenda preciosa; encheremos as nossas casas de despojos;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 14,
+  "texto": "Lança a tua sorte entre nós; teremos todos uma só bolsa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 15,
+  "texto": "Filho meu, não te ponhas a caminho com eles: desvia o pé das suas veredas;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 16,
+  "texto": "Porque os seus pés correm para o mal, e se apressam a derramar sangue."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 17,
+  "texto": "Na verdade debalde se estende a rede perante os olhos de toda a sorte de aves."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 18,
+  "texto": "E estes armam ciladas contra o seu próprio sangue; e as suas próprias vidas espreitam."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 19,
+  "texto": "Assim são as veredas de todo aquele que usa de avareza: ela prenderá a alma de seus amos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 20,
+  "texto": "A suprema sabedoria altamente clama de fora: pelas ruas levanta a sua voz."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 21,
+  "texto": "Nas encruzilhadas, em que há tumultos, clama: às entradas das portas, na cidade profere as suas palavras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 22,
+  "texto": "Até quando, ó símplices, amareis a simplicidade? e vós, escarnecedores, desejareis o escárnio? e vós, loucos, aborrecereis o conhecimento?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 23,
+  "texto": "Tornai-vos à minha repreensão: eis que abundantemente vos derramarei de meu espírito e vos farei saber as minhas palavras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 24,
+  "texto": "Porque clamei, e vós recusastes; estendi a minha mão, e não houve quem desse atenção;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 25,
+  "texto": "Mas rejeitastes todo o meu conselho, e não quisestes a minha repreensão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 26,
+  "texto": "Também eu me rirei na vossa perdição, e zombarei, vindo o vosso temor;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 27,
+  "texto": "Vindo como a assolação o vosso temor, e vindo a vossa perdição como uma tormenta, sobrevindo-vos aperto e angústia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 28,
+  "texto": "Então a mim clamarão, porém eu não responderei; de madrugada me buscarão, porém não me acharão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 29,
+  "texto": "Porque aborreceram o conhecimento; e não elegeram o temor do Senhor;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 30,
+  "texto": "Não consentiram ao meu conselho e desprezaram toda a minha repreensão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 31,
+  "texto": "Assim que comerão do fruto do seu caminho, e fartar-se-ão dos seus próprios conselhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 32,
+  "texto": "Porque o desvio dos símplices os matará, e a prosperidade dos loucos os destruirá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 1,
+  "vers": 33,
+  "texto": "Porém o que me der ouvidos habitará seguramente, e estará descansado do temor do mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 1,
+  "texto": "Filho meu, se aceitares as minhas palavras, e esconderes contigo os meus mandamentos,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 2,
+  "texto": "Para fazeres atento à sabedoria o teu ouvido, e inclinares o teu coração ao entendimento,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 3,
+  "texto": "E se clamares por entendimento, e por inteligência alçares a tua voz,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 4,
+  "texto": "Se como a prata a buscares e como a tesouros escondidos a esquadrinhares,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 5,
+  "texto": "Então entenderás o temor do Senhor, e acharás o conhecimento de Deus."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 6,
+  "texto": "Porque o Senhor é o que dá a sabedoria: da sua boca é que sai o conhecimento e o entendimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 7,
+  "texto": "Ele reserva a verdadeira sabedoria para os retos: escudo é para os que caminham na sinceridade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 8,
+  "texto": "Para que guardem as veredas do juízo: e ele o caminho dos seus santos conservará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 9,
+  "texto": "Então entenderás justiça, e juízo, e equidades, e todas as boas veredas,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 10,
+  "texto": "Quando a sabedoria entrar no teu coração, e o conhecimento for suave à tua alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 11,
+  "texto": "O bom siso te guardará e a inteligência te conservará;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 12,
+  "texto": "Para te fazer escapar do mau caminho, e do homem que fala coisas perversas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 13,
+  "texto": "Dos que deixam as veredas da retidão, para andarem pelos caminhos das trevas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 14,
+  "texto": "Que se alegram de mal fazer, e folgam com as perversidades dos maus."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 15,
+  "texto": "Cujas veredas são tortuosas e que se desviam nas suas carreiras,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 16,
+  "texto": "Para te fazer escapar da mulher estranha, e da estrangeira que lisonjeia com suas palavras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 17,
+  "texto": "Que deixa o guia da sua mocidade e se esquece do concerto do seu Deus."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 18,
+  "texto": "Porque a sua casa se inclina para a morte, e as suas veredas para os defuntos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 19,
+  "texto": "Todos os que entrarem a ela não tornarão a sair, e não atinarão com as veredas da vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 20,
+  "texto": "Para andares pelo caminho dos bons, e guardares as veredas dos justos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 21,
+  "texto": "Porque os retos habitarão a terra, e os sinceros permanecerão nela."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 2,
+  "vers": 22,
+  "texto": "Mas os ímpios serão arrancados da terra, e os aleivosos serão dela exterminados."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 1,
+  "texto": "Filho meu, não te esqueças da minha lei, e o teu coração guarde os meus mandamentos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 2,
+  "texto": "Porque eles te acrescentarão longura de dias, e anos de vida e paz."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 3,
+  "texto": "Não te desamparem a benignidade e a fidelidade: ata-as ao teu pescoço; escreve-as na tábua do teu coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 4,
+  "texto": "E acharás graça e bom entendimento aos olhos de Deus e dos homens."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 5,
+  "texto": "Confia no Senhor com todo o teu coração, e não te estribes no teu próprio entendimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 6,
+  "texto": "Reconhece-o em todos os teus caminhos, e ele endireitará as tuas veredas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 7,
+  "texto": "Não sejas sábio a teus próprios olhos: teme ao Senhor e aparta-te do mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 8,
+  "texto": "Isto será saúde para o teu umbigo, e regadura para os teus ossos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 9,
+  "texto": "Honra ao Senhor com a tua fazenda, e com as primícias de toda a tua renda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 10,
+  "texto": "E se encherão os teus celeiros de fartura, e trasbordarão de mosto os teus lagares."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 11,
+  "texto": "Filho meu, não rejeites a correção do Senhor, nem te enojes da sua repreensão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 12,
+  "texto": "Porque o Senhor repreende aquele a quem ama, assim como o pai ao filho a quem quer bem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 13,
+  "texto": "Bem-aventurado o homem que acha sabedoria, e o homem que produz inteligência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 14,
+  "texto": "Porque melhor é a sua mercadoria do que a mercadoria de prata, e a sua renda do que o ouro mais fino."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 15,
+  "texto": "Mais preciosa é do que os rubis, e tudo o que mais podes desejar não se pode comparar a ela."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 16,
+  "texto": "Longura de dias há na sua mão direita: na sua esquerda riquezas e honra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 17,
+  "texto": "Os caminhos dela são caminhos de delícias, e todas as suas veredas paz."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 18,
+  "texto": "É árvore da vida para os que dela pegam, e bem-aventurados são todos os que a retêm."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 19,
+  "texto": "O Senhor com sabedoria fundou a terra: preparou os céus com entendimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 20,
+  "texto": "Pelo seu conhecimento se fenderam os abismos, e as nuvens destilam o orvalho."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 21,
+  "texto": "Filho meu, não se apartem estes dos teus olhos: guarda a verdadeira sabedoria e o bom siso;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 22,
+  "texto": "Porque serão vida para a tua alma, e graça para o teu pescoço."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 23,
+  "texto": "Então andarás com confiança pelo teu caminho, e não tropeçará o teu pé."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 24,
+  "texto": "Quando te deitares, não temerás: mas te deitarás e o teu sono será suave."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 25,
+  "texto": "Não temas o pavor repentino, nem a assolação dos ímpios quando vier."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 26,
+  "texto": "Porque o Senhor será a tua esperança, e guardará os teus pés de os prenderem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 27,
+  "texto": "Não detenhas dos seus donos o bem, tendo na tua mão poder fazê-lo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 28,
+  "texto": "Não digas ao teu próximo: Vai, e torna, e amanhã to darei: tendo-o tu contigo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 29,
+  "texto": "Não maquines mal contra o teu próximo, pois habita contigo confiadamente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 30,
+  "texto": "Não contendas contra alguém sem razão, se te não tem feito mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 31,
+  "texto": "Não tenhas inveja do homem violento, nem elejas algum de seus caminhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 32,
+  "texto": "Porque o perverso é abominação ao Senhor, mas com os sinceros está o seu segredo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 33,
+  "texto": "A maldição do Senhor habita na casa do ímpio, mas à habitação dos justos abençoará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 34,
+  "texto": "Certamente ele escarnecerá dos escarnecedores, mas dará graça aos mansos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 3,
+  "vers": 35,
+  "texto": "Os sábios herdarão honra, porém os loucos tomam sobre si confusão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 1,
+  "texto": "Ouvi, filhos, a correção do pai, e estai atentos para conhecerdes a prudência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 2,
+  "texto": "Pois dou-vos boa doutrina: não deixeis a minha lei."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 3,
+  "texto": "Porque eu era filho de meu pai: tenro, e único diante de minha mãe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 4,
+  "texto": "E ele ensinava-me, e dizia-me: Retenha as minhas palavras o teu coração: guarda os meus mandamentos, e vive."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 5,
+  "texto": "Adquire a sabedoria, adquire a inteligência, e não te esqueças nem te apartes das palavras da minha boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 6,
+  "texto": "Não a desampares, e ela te guardará: ama-a, e ela se te conservará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 7,
+  "texto": "O princípio da sabedoria é adquirir a sabedoria: adquire pois a sabedoria, e com toda a tua possessão adquire o entendimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 8,
+  "texto": "Exalta-a, e ela te exaltará; e, abraçando-a tu, ela te honrará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 9,
+  "texto": "Dará à tua cabeça um diadema de graça e uma coroa de glória te entregará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 10,
+  "texto": "Ouve, filho meu, e aceita as minhas palavras, e se te multiplicarão os anos de vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 11,
+  "texto": "No caminho da sabedoria te ensinei, e pelas carreiras direitas te fiz andar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 12,
+  "texto": "Por elas andando, não se estreitarão os teus passos; e, se correres, não tropeçarás."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 13,
+  "texto": "Pega-te à correção e não a largues: guarda-a, porque ela é a tua vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 14,
+  "texto": "Não entres na vereda dos ímpios, nem andes pelo caminho dos maus."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 15,
+  "texto": "Rejeita-o; não passes por ele: desvia-te dele e passa de largo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 16,
+  "texto": "Pois não dormem, se não fizerem mal, e foge deles o sono se não fizerem tropeçar alguém."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 17,
+  "texto": "Porque comem o pão da impiedade, e bebem o vinho das violências."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 18,
+  "texto": "Porém a vereda dos justos é como a luz resplandecente que vai adiante e ilumina até ao dia perfeito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 19,
+  "texto": "O caminho dos ímpios é como a escuridão: nem sabem em que tropeçarão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 20,
+  "texto": "Filho meu, atenta para as minhas palavras: às minhas razões inclina o teu ouvido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 21,
+  "texto": "Não as deixes apartar-se dos teus olhos: guarda-as no meio do teu coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 22,
+  "texto": "Porque são vida para os que as acham, e saúde para todo o seu corpo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 23,
+  "texto": "Sobre tudo o que se deve guardar, guarda o teu coração, porque dele procedem as saídas da vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 24,
+  "texto": "Desvia de ti a tortuosidade da boca, e alonga de ti a perversidade dos beiços."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 25,
+  "texto": "Os teus olhos olhem direitos, e as tuas pálpebras olhem diretamente diante de ti."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 26,
+  "texto": "Pondera a vereda de teus pés, e todos os teus caminhos sejam bem ordenados!"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 4,
+  "vers": 27,
+  "texto": "Não declines nem para a direita nem para a esquerda: retira o teu pé do mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 1,
+  "texto": "Filho meu, atende à minha sabedoria: à minha inteligência inclina o teu ouvido;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 2,
+  "texto": "Para que conserves os meus avisos e os teus beiços guardem o conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 3,
+  "texto": "Porque os lábios da estranha destilam favos de mel, e o seu paladar é mais macio do que o azeite."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 4,
+  "texto": "Porém o seu fim é amargoso como o absíntio, agudo como a espada de dois fios."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 5,
+  "texto": "Os seus pés descem à morte: os seus passos pegam no inferno."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 6,
+  "texto": "Para que não ponderes a vereda da vida, são as suas carreiras variáveis, e não saberás delas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 7,
+  "texto": "Agora, pois, filhos, dai-me ouvidos, e não vos desvieis das palavras da minha boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 8,
+  "texto": "Alonga dela o teu caminho, e não chegues à porta da sua casa;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 9,
+  "texto": "Para que não dês a outros a tua honra, nem os teus anos a cruéis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 10,
+  "texto": "Para que não se fartem os estranhos do teu poder, e todos os teus afadigados trabalhos não entrem na casa do estrangeiro,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 11,
+  "texto": "E gemas no teu fim, consumindo-se a tua carne e o teu corpo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 12,
+  "texto": "E digas: Como aborreci a correção! e desprezou o meu coração a repreensão!"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 13,
+  "texto": "E não escutei a voz dos meus ensinadores, nem a meus mestres inclinei o meu ouvido!"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 14,
+  "texto": "Quase que em todo o mal me achei no meio da congregação e do ajuntamento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 15,
+  "texto": "Bebe água da tua cisterna, e das correntes do teu poço."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 16,
+  "texto": "Derramem-se por de fora as tuas fontes, e pelas ruas os ribeiros de águas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 17,
+  "texto": "Sejam para ti só, e não para os estranhos contigo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 18,
+  "texto": "Seja bendito o teu manancial, e alegra-te da mulher da tua mocidade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 19,
+  "texto": "Como serva amorosa, e gazela graciosa, os seus peitos te saciarão em todo o tempo: e pelo seu amor sejas atraído perpetuamente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 20,
+  "texto": "E porque, filho meu, andarias atraído pela estranha, e abraçarias o seio da estrangeira?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 21,
+  "texto": "Porque os caminhos do homem estão perante os olhos do Senhor, e ele pesa todas as suas carreiras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 22,
+  "texto": "Quanto ao ímpio, as suas iniquidades o prenderão, e com as cordas do seu pecado será detido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 5,
+  "vers": 23,
+  "texto": "Ele morrerá, porque sem correção andou, e pelo excesso da sua loucura andará errado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 1,
+  "texto": "Filho meu, se ficaste por fiador do teu companheiro, se deste a tua mão ao estranho,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 2,
+  "texto": "Enredaste-te com as palavras da tua boca: prendeste-te com as palavras da tua boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 3,
+  "texto": "Faze pois isto agora, filho meu, e livra-te, pois já caíste nas mãos do teu companheiro; vai, humilha-te, e aperta com o teu companheiro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 4,
+  "texto": "Não dês sono aos teus olhos, nem adormecimento às tuas pálpebras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 5,
+  "texto": "Livra-te como o corço da mão do passarinheiro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 6,
+  "texto": "Vai-te à formiga, ó preguiçoso: olha para os seus caminhos, e sê sábio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 7,
+  "texto": "A qual, não tendo superior, nem oficial, nem dominador."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 8,
+  "texto": "Prepara no verão o seu pão: na sega ajunta o seu mantimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 9,
+  "texto": "Oh! preguiçoso, até quando ficarás deitado? quando te levantarás do teu sono?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 10,
+  "texto": "Um pouco de sono, um pouco tosquenejando; um pouco encruzando as mãos, para estar deitado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 11,
+  "texto": "Assim te sobrevirá a tua pobreza como o caminhante, e a tua necessidade como um homem armado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 12,
+  "texto": "O homem de Belial, o homem vicioso, anda em perversidade de boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 13,
+  "texto": "Acena com os olhos, fala com os pés, ensina com os dedos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 14,
+  "texto": "Perversidade há no seu coração, todo o tempo maquina mal: anda semeando contendas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 15,
+  "texto": "Pelo que a sua destruição virá repentinamente: subitamente será quebrantado, sem que haja cura."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 16,
+  "texto": "Estas seis coisas aborrece o Senhor, e sete a sua alma abomina:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 17,
+  "texto": "Olhos altivos, língua mentirosa, e mãos que derramam sangue inocente:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 18,
+  "texto": "O coração que maquina pensamentos viciosos; pés que se apressam a correr para o mal;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 19,
+  "texto": "A testemunha falsa que respira mentiras: e o que semeia contendas entre irmãos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 20,
+  "texto": "Filho meu, guarda o mandamento de teu pai, e não deixes a lei de tua mãe;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 21,
+  "texto": "Ata-os perpetuamente ao teu coração, e pendura-os ao teu pescoço."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 22,
+  "texto": "Quando caminhares, te guiará; quando te deitares, te guardará; quando acordares, ela falará contigo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 23,
+  "texto": "Porque o mandamento é uma lâmpada, e a lei uma luz: e as repreensões da correção são o caminho da vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 24,
+  "texto": "Para te guardarem da má mulher, e das lisonjas da língua estranha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 25,
+  "texto": "Não cobices no teu coração a sua formosura, nem te prendas com os seus olhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 26,
+  "texto": "Porque por causa de uma mulher prostituta se chega a pedir um bocado de pão; e a mulher dada a homens anda à caça da preciosa alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 27,
+  "texto": "Acaso tomará alguém fogo no seu seio, sem que os seus vestidos se queimem?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 28,
+  "texto": "Ou andará alguém sobre as brasas, sem que se queimem os seus pés?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 29,
+  "texto": "Assim será o que entrar à mulher do seu próximo: não ficará inocente todo aquele que a tocar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 30,
+  "texto": "Não injuriam ao ladrão, quando furta, para saciar a sua alma, tendo fome;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 31,
+  "texto": "Mas, achado, pagará sete vezes tanto: dará toda a fazenda de sua casa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 32,
+  "texto": "Porém o que adúltera com uma mulher é falto de entendimento; destrói a sua alma, o que tal faz."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 33,
+  "texto": "Achará castigo e vilipêndio, e o seu opróbrio nunca se apagará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 34,
+  "texto": "Porque ciúmes são furores do marido, e de maneira nenhuma perdoará no dia da vingança."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 6,
+  "vers": 35,
+  "texto": "Nenhum resgate aceitará, nem consentirá, ainda que aumentes os presentes."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 1,
+  "texto": "Filho meu, guarda as minhas palavras, e esconde dentro de ti os meus mandamentos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 2,
+  "texto": "Guarda os meus mandamentos, e vive; e a minha lei, como as meninas dos teus olhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 3,
+  "texto": "Ata-os aos teus dedos, escreve-os na tábua do teu coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 4,
+  "texto": "Dize à sabedoria, Tu és minha irmã; e à prudência chama parenta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 5,
+  "texto": "Para te guardarem da mulher alheia, da estrangeira, que lisonjeia com as suas palavras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 6,
+  "texto": "Porque da janela da minha casa, por minhas grades olhando eu,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 7,
+  "texto": "Vi entre os símplices, descobri entre os moços, um mancebo falto de juízo,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 8,
+  "texto": "Que passava pela rua junto à sua esquina, e seguia o caminho da sua casa;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 9,
+  "texto": "No crepúsculo, à tarde do dia, na tenebrosa noite e na escuridão;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 10,
+  "texto": "E eis que uma mulher lhe saiu ao encontro, com enfeites de prostituta, e astuta de coração:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 11,
+  "texto": "Esta era alvoroçadora, e contenciosa; não paravam em sua casa os seus pés;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 12,
+  "texto": "Agora por fora, depois pelas ruas, e espreitando por todos os cantos:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 13,
+  "texto": "E pegou dele, e o beijou; esforçou o seu rosto, e disse-lhe:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 14,
+  "texto": "Sacrifícios pacíficos tenho comigo; hoje paguei os meus votos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 15,
+  "texto": "Por isto saí ao encontro a buscar diligentemente a tua face, e te achei."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 16,
+  "texto": "Já cobri a minha cama com cobertas de tapeçaria, com obras lavradas com linho fino do Egito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 17,
+  "texto": "Já perfumei o meu leito com mirra, aloés, e canela."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 18,
+  "texto": "Vem, saciemo-nos de amores até pela manhã: alegremo-nos com amores."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 19,
+  "texto": "Porque já o marido não está em sua casa: foi fazer uma jornada ao longe:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 20,
+  "texto": "Um saquitel de dinheiro levou na sua mão: ao dia apontado virá a sua casa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 21,
+  "texto": "Seduziu-o com a multidão das suas palavras, com as lisonjas dos seus lábios o persuadiu."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 22,
+  "texto": "Segue-a logo, como boi que vai ao matadouro, e como o louco ao castigo das prisões;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 23,
+  "texto": "Até que a flecha lhe atravesse o fígado, como a ave que se apressa para o laço, e não sabe que está armado contra a sua vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 24,
+  "texto": "Agora pois, filhos, dai-me ouvidos, e estai atentos às palavras da minha boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 25,
+  "texto": "Não se desvie para os seus caminhos o teu coração, e não andes perdido nas suas veredas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 26,
+  "texto": "Porque a muitos feridos derribou; e são muitíssimos os que por ela foram mortos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 7,
+  "vers": 27,
+  "texto": "Caminhos da sepultura são a sua casa, que descem às câmaras da morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 1,
+  "texto": "Não clama acaso a sabedoria, e a inteligência não dá a sua voz?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 2,
+  "texto": "No cume das alturas, junto ao caminho, nas encruzilhadas das veredas se põe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 3,
+  "texto": "Da banda das portas da cidade, à entrada da cidade, e à entrada das portas está gritando."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 4,
+  "texto": "A vós, ó homens, clamo; e a minha voz se dirige aos filhos dos homens."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 5,
+  "texto": "Entendei, ó símplices, a prudência: e vós, loucos, entendei do coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 6,
+  "texto": "Ouvi, porque falarei coisas excelentes: os meus lábios se abrirão para a equidade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 7,
+  "texto": "Porque a minha boca proferirá a verdade, e os meus lábios abominam a impiedade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 8,
+  "texto": "Em justiça estão todas as palavras da minha boca: não há nelas nenhuma coisa tortuosa nem perversa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 9,
+  "texto": "Todas elas são retas para o que bem as entende, e justas para os que acham o conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 10,
+  "texto": "Aceitai a minha correção, e não a prata: e o conhecimento, mais do que o ouro fino escolhido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 11,
+  "texto": "Porque melhor é a sabedoria do que os rubis; e tudo o que mais se deseja não se pode comparar com ela."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 12,
+  "texto": "Eu, a sabedoria, habito com a prudência, e acho a ciência dos conselhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 13,
+  "texto": "O temor do Senhor é aborrecer o mal: a soberba, e a arrogância, e o mau caminho, e a boca perversa, aborreço."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 14,
+  "texto": "Meu é o conselho e verdadeira sabedoria: eu sou o entendimento, minha é a fortaleza."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 15,
+  "texto": "Por mim reinam os reis e os príncipes ordenam justiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 16,
+  "texto": "Por mim dominam os dominadores, e príncipes, todos os juízes da terra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 17,
+  "texto": "Eu amo aos que me amam, e os que de madrugada me buscam me acharão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 18,
+  "texto": "Riquezas e honra estão comigo; como também opulência durável e justiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 19,
+  "texto": "Melhor é o meu fruto do que o fino ouro e do que o ouro refinado, e as minhas novidades do que a prata escolhida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 20,
+  "texto": "Faço andar pelo caminho da justiça, no meio das veredas do juízo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 21,
+  "texto": "Para que faça herdar bens permanentes aos que me amam, e eu encha os seus tesouros."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 22,
+  "texto": "O Senhor me possuiu no princípio de seus caminhos, desde então, e antes de suas obras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 23,
+  "texto": "Desde a eternidade fui ungida, desde o princípio, antes do começo da terra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 24,
+  "texto": "Quando ainda não havia abismos, fui gerada, quando ainda não havia fontes carregadas de águas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 25,
+  "texto": "Antes que os montes se houvessem assentado, antes dos outeiros, eu era gerada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 26,
+  "texto": "Ainda não tinha feito a terra, nem os campos, nem o princípio dos mais miúdos do mundo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 27,
+  "texto": "Quando preparava os céus, aí estava eu, quando compassava ao redor a face do abismo,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 28,
+  "texto": "Quando afirmava as nuvens de cima, quando fortificava as fontes do abismo,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 29,
+  "texto": "Quando punha ao mar o seu termo, para que as águas não trespassassem o seu mando, quando compunha os fundamentos da terra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 30,
+  "texto": "Então eu estava com ele por aluno: e eu era cada dia as suas delícias, folgando perante ele em todo o tempo;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 31,
+  "texto": "Folgando no seu mundo habitável, e achando as minhas delícias com os filhos dos homens."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 32,
+  "texto": "Agora, pois, filhos, ouvi-me, porque bem-aventurados serão os que guardarem os meus caminhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 33,
+  "texto": "Ouvi a correção, e sede sábios, e não a rejeiteis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 34,
+  "texto": "Bem-aventurado o homem que me dá ouvidos, velando às minhas portas cada dia, esperando às ombreiras das minhas entradas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 35,
+  "texto": "Porque o que me achar achará a vida, e alcançará favor do Senhor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 8,
+  "vers": 36,
+  "texto": "Mas o que pecar contra mim violentará a sua própria alma: todos os que me aborrecem amam a morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 1,
+  "texto": "A Sabedoria já edificou a sua casa, já lavrou as suas sete colunas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 2,
+  "texto": "Já sacrificou as suas vítimas, misturou o seu vinho: e já preparou a sua mesa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 3,
+  "texto": "Já mandou as suas criadas, já anda convidando desde as alturas da cidade, dizendo:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 4,
+  "texto": "Quem é simples, volte-se para aqui. Aos faltos de entendimento diz:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 5,
+  "texto": "Vinde, comei do meu pão, e bebei do vinho que tenho misturado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 6,
+  "texto": "Deixai a parvoíce, e vivei; e andai pelo caminho do entendimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 7,
+  "texto": "O que repreende ao escarnecedor, afronta toma para si; e o que redargui ao ímpio, pega-se-lhe a sua mancha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 8,
+  "texto": "Não repreendas ao escarnecedor, para que te não aborreça: repreende ao sábio, e amar-te-á."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 9,
+  "texto": "Dá ao sábio, e ele se fará mais sábio: ensina ao justo, e se aumentará em doutrina."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 10,
+  "texto": "O temor do Senhor é o princípio da sabedoria, e a ciência do Santo a prudência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 11,
+  "texto": "Porque por mim se multiplicam os teus dias, e anos de vida se te aumentarão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 12,
+  "texto": "Se fores sábio, para ti sábio serás; e, se fores escarnecedor, tu só o suportarás."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 13,
+  "texto": "A mulher louca é alvoroçadora, é simples, e não sabe coisa nenhuma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 14,
+  "texto": "E assenta-se à porta da sua casa sobre uma cadeira, nas alturas da cidade,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 15,
+  "texto": "Para chamar aos que passam pelo caminho, e endireitam as suas veredas, dizendo:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 16,
+  "texto": "Quem é simples, volte-se para aqui. E aos faltos de entendimento diz:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 17,
+  "texto": "As águas roubadas são doces, e o pão tomado às escondidas é suave."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 9,
+  "vers": 18,
+  "texto": "Porém não sabes que ali estão os mortos: os seus convidados estão nas profundezas do inferno."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 1,
+  "texto": "Provérbios de Salomão. O filho sábio alegra a seu pai, mas o filho louco é a tristeza de sua mãe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 2,
+  "texto": "Os tesouros da impiedade de nada aproveitam; porém a justiça livra da morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 3,
+  "texto": "O Senhor não deixa ter fome a alma do justo, mas a fazenda dos ímpios rechaça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 4,
+  "texto": "O que trabalha com mão enganosa empobrece, mas a mão dos diligentes enriquece."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 5,
+  "texto": "O que ajunta no verão é filho entendido, mas o que dorme na sega é filho que faz envergonhar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 6,
+  "texto": "Bênçãos há sobre a cabeça do justo, mas a violência cobre a boca dos ímpios."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 7,
+  "texto": "A memória do justo é abençoada, mas o nome dos ímpios apodrecerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 8,
+  "texto": "O sábio de coração aceita os mandamentos, mas o louco de lábios será transtornado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 9,
+  "texto": "Quem anda em sinceridade, anda seguro; mas o que perverte os seus caminhos será conhecido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 10,
+  "texto": "O que acena com os olhos dá dores, e o tolo de lábios será transtornado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 11,
+  "texto": "A boca do justo é fonte de vida, mas a boca dos ímpios cobre a violência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 12,
+  "texto": "O ódio excita contendas, mas o amor cobre todas as transgressões."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 13,
+  "texto": "Nos lábios do entendido se acha a sabedoria, mas a vara é para as costas do falto de entendimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 14,
+  "texto": "Os sábios escondem a sabedoria; mas a boca do tolo está perto da ruína."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 15,
+  "texto": "A fazenda do rico é a cidade da sua fortaleza: a pobreza dos pobres é a sua ruína."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 16,
+  "texto": "A obra do justo conduz à vida, as novidades do ímpio ao pecado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 17,
+  "texto": "O caminho para a vida é daquele que guarda a correção, mas o que deixa a repreensão faz errar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 18,
+  "texto": "O que encobre o ódio tem lábios falsos, e o que produz má fama é um insensato."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 19,
+  "texto": "Na multidão de palavras não há falta de transgressão, mas o que modera os seus lábios é prudente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 20,
+  "texto": "Prata escolhida é a língua do justo: o coração dos ímpios é de nenhum preço."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 21,
+  "texto": "Os lábios do justo apascentam a muitos, mas os tolos, por falta de entendimento, morrem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 22,
+  "texto": "A bênção do Senhor é a que enriquece; e não lhe acrescenta dores."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 23,
+  "texto": "Como brincadeira é para o tolo fazer abominação, mas sabedoria para o homem entendido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 24,
+  "texto": "O temor do ímpio virá sobre ele, mas o desejo dos justos Deus lhe cumprirá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 25,
+  "texto": "Como passa a tempestade, assim o ímpio mais não é; mas o justo tem perpétuo fundamento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 26,
+  "texto": "Como vinagre para os dentes, como o fumo para os olhos, assim é o preguiçoso para aqueles que o mandam."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 27,
+  "texto": "O temor do Senhor aumenta os dias, mas os anos dos ímpios serão abreviados."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 28,
+  "texto": "A esperança dos justos é alegria, mas a expectação dos ímpios perecerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 29,
+  "texto": "O caminho do Senhor é fortaleza para os retos, mas ruína será para os que obram iniquidade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 30,
+  "texto": "O justo nunca jamais será abalado, mas os ímpios não habitarão a terra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 31,
+  "texto": "A boca do justo em abundância produz sabedoria, mas a língua da perversidade será desarreigada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 10,
+  "vers": 32,
+  "texto": "Os beiços do justo sabem o que agrada, mas a boca dos ímpios anda cheia de perversidades."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 1,
+  "texto": "Balança enganosa é abominação ao Senhor, mas o peso justo o seu prazer."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 2,
+  "texto": "Vinda a soberba, virá também a afronta; mas com os humildes está a sabedoria."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 3,
+  "texto": "A sinceridade dos sinceros os encaminhará, mas a perversidade dos aleives os destruirá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 4,
+  "texto": "Não aproveitam as riquezas no dia da indignação, mas a justiça livra da morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 5,
+  "texto": "A justiça do sincero endireitará o seu caminho, mas o ímpio pela sua impiedade cairá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 6,
+  "texto": "A justiça dos virtuosos os livrará, mas na sua perversidade serão apanhados os iníquos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 7,
+  "texto": "Morrendo o homem ímpio perece a sua expectação, e a esperança dos injustos se perde."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 8,
+  "texto": "O justo é livre da angústia, e o ímpio vem em seu lugar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 9,
+  "texto": "O hipócrita com a boca destrói ao seu companheiro, mas os justos são livres pelo conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 10,
+  "texto": "No bem dos justos exulta a cidade; e, perecendo os ímpios, há júbilo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 11,
+  "texto": "Pela bênção dos sinceros se exalta a cidade, mas pela boca dos ímpios se derriba."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 12,
+  "texto": "O que carece de entendimento despreza a seu companheiro, mas o homem bem entendido cala-se."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 13,
+  "texto": "O que anda praguejando descobre o segredo, mas o fiel de espírito encobre o negócio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 14,
+  "texto": "Não havendo sábios conselhos, o povo cai, mas na multidão de conselheiros há segurança."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 15,
+  "texto": "Decerto sofrerá severamente aquele que fica por fiador do estranho, mas o que aborrece aos que dão as mãos estará seguro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 16,
+  "texto": "A mulher aprazível guarda a honra, como os violentos guardam as riquezas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 17,
+  "texto": "O homem benigno faz bem à sua própria alma, mas o cruel perturba a sua própria carne."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 18,
+  "texto": "O ímpio faz obra falsa, mas para o que semeia justiça haverá galardão fiel."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 19,
+  "texto": "Como a justiça encaminha para a vida, assim o que segue o mal vai para a sua morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 20,
+  "texto": "Abominação são ao Senhor os perversos de coração, mas os sinceros de caminho são o seu deleite."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 21,
+  "texto": "Ainda que o mau junte mão à mão, não será inculpável, mas a semente dos justos escapará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 22,
+  "texto": "Como joia de ouro na tromba da porca, assim é a mulher formosa, que se aparta da razão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 23,
+  "texto": "O desejo dos justos tão somente é o bem, mas a esperança dos ímpios é a indignação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 24,
+  "texto": "Alguns há que espalham, e ainda se lhes acrescenta mais, e outros que retêm mais do que é justo, mas é para a sua perda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 25,
+  "texto": "A alma abençoante engordará, e o que regar, ele também será regado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 26,
+  "texto": "Ao que retém o trigo o povo amaldiçoa, mas bênção haverá sobre a cabeça do vendedor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 27,
+  "texto": "O que busca cedo o bem busca favor, porém o que procura o mal a esse lhe sobrevirá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 28,
+  "texto": "Aquele que confia nas suas riquezas cairá, mas os justos reverdecerão como a rama."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 29,
+  "texto": "O que perturba a sua casa herdará o vento, e o tolo será servo do entendido de coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 30,
+  "texto": "O fruto do justo é árvore de vida, e o que ganha almas sábio é."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 11,
+  "vers": 31,
+  "texto": "Eis que o justo é recompensado na terra; quanto mais o será o ímpio e o pecador."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 1,
+  "texto": "O que ama a correção ama o conhecimento, mas o que aborrece a repreensão é brutal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 2,
+  "texto": "O homem de bem alcançará o favor do Senhor, mas ao homem de perversas imaginações ele condenará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 3,
+  "texto": "O homem não se estabelecerá pela impiedade, mas a raiz dos justos não será removida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 4,
+  "texto": "A mulher virtuosa é a coroa do seu senhor, mas a que faz vergonha é como apodrecimento nos seus ossos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 5,
+  "texto": "Os pensamentos dos justos são juízo, mas os conselhos dos ímpios engano."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 6,
+  "texto": "As palavras dos ímpios são de armarem ciladas ao sangue, mas a boca dos retos os fará escapar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 7,
+  "texto": "Transtornados serão os ímpios, e não serão mais, mas a casa dos justos permanecerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 8,
+  "texto": "Segundo o seu entendimento, será louvado cada qual, mas o perverso de coração estará em desprezo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 9,
+  "texto": "Melhor é o que se estima em pouco, e tem servos, do que o que se honra a si mesmo e tem falta de pão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 10,
+  "texto": "O justo atende pela vida dos seus animais, mas as misericórdias dos ímpios são cruéis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 11,
+  "texto": "O que lavra a sua terra se fartará de pão mas o que segue os ociosos está falto de juízo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 12,
+  "texto": "Deseja o ímpio a rede dos males, mas a raiz dos justos produz o seu fruto."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 13,
+  "texto": "O laço do ímpio está na transgressão dos lábios, mas o justo sairá da angústia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 14,
+  "texto": "Do fruto da boca cada um se farta de bem, e a recompensa das mãos dos homens se lhe tornará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 15,
+  "texto": "O caminho do tolo é reto aos seus olhos, mas o que dá ouvidos ao conselho é sábio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 16,
+  "texto": "A ira do louco se conhece no mesmo dia, mas o avisado encobre a afronta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 17,
+  "texto": "O que produz a verdade manifesta a justiça, mas a testemunha da falsidade o engano."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 18,
+  "texto": "Há alguns que falam palavras como estocadas de espada, mas a língua dos sábios é saúde."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 19,
+  "texto": "O lábio de verdade ficará para sempre, mas a língua de falsidade dura por um só momento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 20,
+  "texto": "Engano há no coração dos que maquinam mal, mas alegria têm os que aconselham a paz."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 21,
+  "texto": "Nenhum agravo sobrevirá ao justo, mas os ímpios ficam cheios de mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 22,
+  "texto": "Os lábios mentirosos são abomináveis ao Senhor, mas os que obram fielmente são o seu deleite."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 23,
+  "texto": "O homem avisado encobre o conhecimento, mas o coração dos tolos proclama a estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 24,
+  "texto": "A mão dos diligentes dominará, mas os enganadores serão tributários."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 25,
+  "texto": "A solicitude no coração do homem o abate, mas uma boa palavra o alegra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 26,
+  "texto": "Mais excelente é o justo do que o companheiro, mas o caminho dos ímpios os faz errar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 27,
+  "texto": "O preguiçoso não assará a sua caça, mas o precioso bem do homem é ser diligente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 12,
+  "vers": 28,
+  "texto": "Na vereda da justiça está a vida, e no caminho da sua carreira não há morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 1,
+  "texto": "O filho sábio ouve a correção do pai; mas o escarnecedor não ouve a repreensão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 2,
+  "texto": "Do fruto da boca cada um comerá o bem, mas a alma dos prevaricadores comerá a violência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 3,
+  "texto": "O que guarda a sua boca conserva a sua alma, mas o que dilata os seus lábios tem perturbação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 4,
+  "texto": "A alma do preguiçoso deseja, e coisa nenhuma alcança, mas a alma dos diligentes se engorda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 5,
+  "texto": "O justo aborrece a palavra de mentira, mas o ímpio se faz vergonha, e se confunde."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 6,
+  "texto": "A justiça guarda ao sincero de caminho, mas a impiedade transtornará o pecador."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 7,
+  "texto": "Há alguns que se fazem ricos, e não têm coisa nenhuma, e outros que se fazem pobres e têm muita fazenda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 8,
+  "texto": "O resgate da vida de cada um são as suas riquezas, mas o pobre não ouve as ameaças."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 9,
+  "texto": "A luz dos justos alegra, mas a candeia dos ímpios se apagará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 10,
+  "texto": "Da soberba só provém a contenda, mas com os que se aconselham se acha a sabedoria."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 11,
+  "texto": "A fazenda que procede da vaidade se diminuirá, mas quem a ajunta com a mão a aumentará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 12,
+  "texto": "A esperança deferida enfraquece o coração, mas o desejo chegado é árvore de vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 13,
+  "texto": "O que despreza a palavra perecerá, mas o que teme o mandamento será galardoado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 14,
+  "texto": "A doutrina do sábio é uma fonte de vida para se desviar dos laços da morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 15,
+  "texto": "O bom entendimento dá graça, mas o caminho dos prevaricadores é áspero."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 16,
+  "texto": "Todo o prudente obra com conhecimento, mas o tolo espraia a sua loucura."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 17,
+  "texto": "O ímpio mensageiro cai no mal, mas o embaixador fiel é saúde."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 18,
+  "texto": "Pobreza e afronta virão ao que rejeita a correção, mas o que guarda a repreensão será venerado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 19,
+  "texto": "O desejo que se cumpre deleita a alma, mas apartar-se do mal é abominável para os loucos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 20,
+  "texto": "O que anda com os sábios, ficará sábio, mas o companheiro dos tolos sofrerá severamente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 21,
+  "texto": "O mal perseguirá aos pecadores, mas os justos serão galardoados com bem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 22,
+  "texto": "O homem de bem deixa uma herança aos filhos de seus filhos, mas a fazenda do pecador se deposita para o justo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 23,
+  "texto": "A lavoura dos pobres dá abundância de mantimento, mas alguns há que se consomem por falta de juízo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 24,
+  "texto": "O que retém a sua vara aborrece a seu filho, mas o que o ama madruga a castigá-lo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 13,
+  "vers": 25,
+  "texto": "O justo come até fartar-se a sua alma, mas o ventre dos ímpios terá necessidade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 1,
+  "texto": "Toda a mulher sabia edifica a sua casa: mas a tola a derriba com as suas mãos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 2,
+  "texto": "O que anda na sua sinceridade teme ao Senhor, mas o que se desvia de seus caminhos o despreza."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 3,
+  "texto": "Na boca do tolo está a vara da soberba, mas os lábios dos sábios os conservam."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 4,
+  "texto": "Não havendo bois, a manjedoura está limpa, mas pela força do boi há abundância de colheitas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 5,
+  "texto": "A testemunha verdadeira não mentirá, mas a testemunha falsa se desboca em mentiras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 6,
+  "texto": "O escarnecedor busca sabedoria, e nenhuma acha, mas para o prudente o conhecimento é fácil."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 7,
+  "texto": "Vai-te de diante do homem insensato, porque nele não divisarás os lábios do conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 8,
+  "texto": "A sabedoria do prudente é entender o seu caminho, mas a estultícia dos tolos é engano."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 9,
+  "texto": "Os loucos zombam do pecado, mas entre os retos há benevolência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 10,
+  "texto": "O coração conhece a sua própria amargura, e o estranho não se entremeterá na sua alegria."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 11,
+  "texto": "A casa dos ímpios se desfará, mas a tenda dos retos florescerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 12,
+  "texto": "Há caminho que ao homem parece direito, mas o fim dele são os caminhos da morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 13,
+  "texto": "Até no riso terá dor o coração, e o fim da alegria é tristeza."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 14,
+  "texto": "Dos seus caminhos se fartará o que declina no coração, mas o homem bom se fartará de si mesmo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 15,
+  "texto": "O simples dá crédito a cada palavra, mas o prudente atenta para os seus passos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 16,
+  "texto": "O sábio teme, e desvia-se do mal, mas o tolo se encoleriza, e dá-se por seguro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 17,
+  "texto": "O que presto se indigna, fará doidices, e o homem de más imaginações será aborrecido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 18,
+  "texto": "Os símplices herdarão a estultícia, mas os prudentes se coroarão de conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 19,
+  "texto": "Os maus se inclinaram diante dos bons, e os ímpios diante das portas do justo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 20,
+  "texto": "O pobre é aborrecido até do companheiro, porém os amigos dos ricos são muitos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 21,
+  "texto": "O que despreza ao seu companheiro peca, mas o que se compadece dos humildes é bem-aventurado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 22,
+  "texto": "Acaso não erram os que obram o mal? mas beneficência e fidelidade serão para os que obram o bem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 23,
+  "texto": "Em todo o trabalho proveito há, mas a palavra dos lábios só encaminha à pobreza."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 24,
+  "texto": "A coroa dos sábios é a sua riqueza, a estultícia dos tolos é só estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 25,
+  "texto": "A testemunha verdadeira livra as almas, mas o que se desboca em mentiras é enganador."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 26,
+  "texto": "No temor do Senhor há firme confiança, e ele será um refúgio para seus filhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 27,
+  "texto": "O temor do Senhor é uma fonte de vida, para se desviarem dos laços da morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 28,
+  "texto": "Na multidão do povo está a magnificência do rei, mas na falta do povo a perturbação do príncipe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 29,
+  "texto": "O longânimo é grande em entendimento, mas o que é de espírito impaciente assinala a sua loucura."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 30,
+  "texto": "O coração com saúde é a vida da carne, mas a inveja é a podridão dos ossos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 31,
+  "texto": "O que oprime ao pobre insulta àquele que o criou, mas o que se compadece do necessitado o honra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 32,
+  "texto": "Pela sua malícia será lançado fora o ímpio, mas o justo até na sua morte tem confiança."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 33,
+  "texto": "No coração do prudente repousa a sabedoria, mas o que há no interior dos tolos se conhece."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 34,
+  "texto": "A justiça exalta ao povo, mas o pecado é o opróbrio das nações."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 14,
+  "vers": 35,
+  "texto": "O Rei tem seu contentamento no servo prudente, mas sobre o que envergonha cairá o seu furor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 1,
+  "texto": "A resposta branda desvia o furor, mas a palavra de dor suscita a ira."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 2,
+  "texto": "A língua dos sábios adorna a sabedoria, mas a boca dos tolos derrama a estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 3,
+  "texto": "Os olhos do Senhor estão em todo o lugar, contemplando os maus e os bons."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 4,
+  "texto": "A medicina da língua é árvore de vida, mas a perversidade nela quebranta o espírito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 5,
+  "texto": "O tolo despreza a correção de seu pai, mas o que observa a repreensão prudentemente se haverá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 6,
+  "texto": "Na casa do justo há um grande tesouro, mas nos frutos do ímpio há perturbação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 7,
+  "texto": "Os lábios dos sábios derramarão o conhecimento, mas o coração dos tolos não fará assim."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 8,
+  "texto": "O sacrifício dos ímpios é abominável ao Senhor, mas a oração dos retos é o seu contentamento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 9,
+  "texto": "O caminho do ímpio é abominável ao Senhor, mas ao que segue a justiça amará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 10,
+  "texto": "Correção molesta há para o que deixa a vereda, e o que aborrece a repreensão morrerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 11,
+  "texto": "O inferno e a perdição estão perante o Senhor: quanto mais os corações dos filhos dos homens?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 12,
+  "texto": "Não ama o escarnecedor aquele que o repreende, nem se chegará aos sábios."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 13,
+  "texto": "O coração alegre aformoseia o rosto, mas pela dor do coração o espírito se abate."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 14,
+  "texto": "O coração entendido buscará o conhecimento, mas a boca dos tolos se apascentará de estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 15,
+  "texto": "Todos os dias do oprimido são maus, mas o coração alegre é um banquete contínuo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 16,
+  "texto": "Melhor é o pouco com o temor do Senhor, do que um grande tesouro, onde há inquietação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 17,
+  "texto": "Melhor é a comida de hortaliça, onde há amor, do que o boi cevado, e com ele o ódio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 18,
+  "texto": "O homem iracundo suscita contendas, mas o longânimo apaziguará a luta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 19,
+  "texto": "O caminho do preguiçoso é como a sebe de espinhos, mas a vereda dos retos está bem igualada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 20,
+  "texto": "O filho sábio alegrará a seu pai, mas o homem insensato despreza a sua mãe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 21,
+  "texto": "A estultícia é alegria para o que carece de entendimento, mas o homem entendido anda retamente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 22,
+  "texto": "Os pensamentos se dissipam, quando não há conselho, mas com a multidão de conselheiros se confirmarão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 23,
+  "texto": "O homem se alegra na resposta da sua boca, e a palavra a seu tempo quão boa é!"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 24,
+  "texto": "Para o entendido, o caminho da vida vai para cima, para que se desvie do inferno de baixo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 25,
+  "texto": "O Senhor arrancará a casa dos soberbos, mas estabelecerá o termo da viúva."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 26,
+  "texto": "Abomináveis são ao Senhor os pensamentos do mau, mas as palavras dos limpos são aprazíveis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 27,
+  "texto": "O que exercita avareza perturba a sua casa, mas o que aborrece presentes viverá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 28,
+  "texto": "O coração do justo medita o que há de responder, mas a boca dos ímpios derrama em abundância coisas más."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 29,
+  "texto": "Longe está o Senhor dos ímpios, mas escutará a oração dos justos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 30,
+  "texto": "A luz dos olhos alegra o coração, a boa fama engorda os ossos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 31,
+  "texto": "Os ouvidos que escutam a repreensão da vida no meio dos sábios farão a sua morada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 32,
+  "texto": "O que rejeita a correção menospreza a sua alma, mas o que escuta a repreensão adquire entendimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 15,
+  "vers": 33,
+  "texto": "O temor do Senhor é a correção da sabedoria, e diante da honra vai a humildade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 1,
+  "texto": "Do homem são as preparações do coração, mas do Senhor a resposta da boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 2,
+  "texto": "Todos os caminhos do homem são limpos aos seus olhos, mas o Senhor pesa os espíritos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 3,
+  "texto": "Confia do Senhor as tuas obras, e teus pensamentos serão estabelecidos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 4,
+  "texto": "O Senhor fez todas as coisas para si, para os seus próprios fins, e até ao ímpio para o dia do mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 5,
+  "texto": "Abominação é ao Senhor todo o altivo de coração: ainda que ele junte mão à mão, não será inocente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 6,
+  "texto": "Pela misericórdia e pela fidelidade se expia a iniquidade, e pelo temor do Senhor os homens se desviam do mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 7,
+  "texto": "Sendo os caminhos do homem agradáveis ao Senhor, até a seus inimigos faz que tenham paz com ele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 8,
+  "texto": "Melhor é o pouco com justiça, do que a abundância de colheita com injustiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 9,
+  "texto": "O coração do homem considera o seu caminho, mas o Senhor lhe dirige os passos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 10,
+  "texto": "Adivinhação se acha nos lábios do rei: em juízo não prevaricará a sua boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 11,
+  "texto": "O peso e a balança justa são do Senhor: obra sua são todos os pesos da bolsa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 12,
+  "texto": "Abominação é para os reis obrarem impiedade, porque com justiça se estabelece o trono."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 13,
+  "texto": "Os lábios de justiça são o contentamento dos reis, e eles amarão ao que fala coisas retas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 14,
+  "texto": "O furor do rei é como uns mensageiros da morte, mas o homem sábio o apaziguará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 15,
+  "texto": "Na luz do rosto do rei está a vida, e a sua benevolência é como a nuvem da chuva serôdia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 16,
+  "texto": "Quanto melhor é adquirir a sabedoria do que o ouro! e quanto mais excelente adquirir a prudência do que a prata!"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 17,
+  "texto": "A carreira dos retos é desviar-se do mal; o que guarda a sua alma conserva o seu caminho."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 18,
+  "texto": "A soberba precede a ruína, e a altivez do espírito precede a queda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 19,
+  "texto": "Melhor é ser humilde de espírito com os mansos, do que repartir o despojo com os soberbos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 20,
+  "texto": "O que atenta prudentemente para a palavra achará o bem, e o que confia no Senhor será bem-aventurado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 21,
+  "texto": "O sábio de coração será chamado prudente, e a doçura dos lábios aumentará o ensino."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 22,
+  "texto": "O entendimento, para aqueles que o possuem, é uma fonte de vida, mas a instrução dos tolos é a sua estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 23,
+  "texto": "O coração do sábio instrui a sua boca, e sobre os seus lábios aumentará a doutrina."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 24,
+  "texto": "Favo de mel são as palavras suaves, doces para a alma, e saúde para os ossos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 25,
+  "texto": "Há caminho, que parece direito ao homem, mas o seu fim são os caminhos da morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 26,
+  "texto": "O trabalhador trabalha para si mesmo, porque a sua boca o insta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 27,
+  "texto": "O homem de Belial cava o mal, e nos seus lábios se acha como um fogo ardente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 28,
+  "texto": "O homem perverso levanta a contenda, e o murmurador separa os maiores amigos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 29,
+  "texto": "O homem violento persuade ao seu companheiro, e o guia por caminho não bom."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 30,
+  "texto": "Fecha os olhos para imaginar perversidades; mordendo os lábios, efetua o mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 31,
+  "texto": "Coroa de honra são as cãs, achando-se elas no caminho de justiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 32,
+  "texto": "Melhor é o longânimo do que o valente, e o que governa o seu espírito do que o que toma uma cidade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 16,
+  "vers": 33,
+  "texto": "A sorte se lança no regaço, mas do Senhor procede toda a sua disposição."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 1,
+  "texto": "Melhor é um bocado seco, e com ele a tranquilidade, do que a casa cheia de vítimas, com contenda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 2,
+  "texto": "O servo prudente dominará sobre o filho que faz envergonhar; e entre os irmãos repartirá a herança."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 3,
+  "texto": "O crisol é para a prata, e o forno para o ouro; mas o Senhor prova os corações."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 4,
+  "texto": "O malfazejo atenta para o lábio iníquo: o mentiroso inclina os ouvidos à língua maligna."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 5,
+  "texto": "O que escarnece do pobre insulta ao que o criou; o que se alegra da calamidade não ficará inocente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 6,
+  "texto": "Coroa dos velhos são os filhos dos filhos; e a glória dos filhos são seus pais."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 7,
+  "texto": "Não convém ao tolo o lábio excelente: quanto menos ao príncipe o lábio mentiroso."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 8,
+  "texto": "Pedra preciosa é o presente aos olhos dos que o recebem; para onde quer que se volver, servirá de proveito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 9,
+  "texto": "O que encobre a transgressão busca a amizade, mas o que renova a coisa, separa os maiores amigos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 10,
+  "texto": "Mais profundamente entra a repreensão no prudente, do que cem açoites no tolo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 11,
+  "texto": "Na verdade o rebelde não busca senão o mal, mas mensageiro cruel se enviará contra ele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 12,
+  "texto": "Encontre-se com o homem a ursa roubada dos filhos; mas não o louco na sua estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 13,
+  "texto": "Quanto àquele que torna mal por bem, não se apartará o mal da sua casa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 14,
+  "texto": "Como o que solta as águas, é o princípio da contenda, pelo que, antes que sejas envolto, deixa a porfia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 15,
+  "texto": "O que justifica ao ímpio, e condena ao justo, ambos são abomináveis ao Senhor, tanto um como o outro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 16,
+  "texto": "De que serviria o preço na mão do tolo para comprar a sabedoria, visto que não tem entendimento?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 17,
+  "texto": "Em todo o tempo ama o amigo; e para a angústia nasce o irmão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 18,
+  "texto": "O homem falto de entendimento dá a mão, ficando por fiador diante do seu companheiro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 19,
+  "texto": "O que ama a contenda ama a transgressão; o que alça a sua porta busca a ruína."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 20,
+  "texto": "O perverso de coração nunca achará o bem; e o que tem a língua dobre virá a cair no mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 21,
+  "texto": "O que gera a um tolo para a sua tristeza o faz; e o pai do insensato não se alegrará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 22,
+  "texto": "O coração alegre serve de bom remédio, mas o espírito abatido virá a secar os ossos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 23,
+  "texto": "O ímpio tomará o presente do seio, para perverter as veredas da justiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 24,
+  "texto": "No rosto do entendido se vê a sabedoria, porém os olhos do louco estão nas extremidades da terra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 25,
+  "texto": "O filho insensato é tristeza para seu pai, e amargura para a que o pariu."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 26,
+  "texto": "Não é bom também pôr pena ao justo, nem que firam os príncipes ao que obra justamente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 27,
+  "texto": "Retém as suas palavras o que possui o conhecimento, e o homem de entendimento é de precioso espírito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 17,
+  "vers": 28,
+  "texto": "Até o tolo, quando se cala, será reputado por sábio; e o que cerrar os seus lábios por entendido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 1,
+  "texto": "Busca coisas desejáveis aquele que se separa e se entremete em toda a sabedoria."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 2,
+  "texto": "Não toma prazer o tolo na inteligência, senão em que se descubra o seu coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 3,
+  "texto": "Vindo o ímpio, vem também o desprezo, e com a vergonha a ignomínia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 4,
+  "texto": "Águas profundas são as palavras da boca do homem, e ribeiro trasbordante é a fonte da sabedoria."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 5,
+  "texto": "Não é bom ter respeito à pessoa do ímpio para derribar o justo em juízo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 6,
+  "texto": "Os beiços do tolo entram na contenda, e a sua boca por açoites brada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 7,
+  "texto": "A boca do tolo é a sua própria destruição, e os seus lábios um laço para a sua alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 8,
+  "texto": "As palavras do assoprador são como doces bocados; e elas descem ao íntimo do ventre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 9,
+  "texto": "Também o negligente na sua obra é irmão do desperdiçador."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 10,
+  "texto": "Torre forte é o nome do Senhor; a ele correrá o justo, e estará em alto retiro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 11,
+  "texto": "A fazenda do rico é a cidade da sua fortaleza, e como um muro alto na sua imaginação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 12,
+  "texto": "Antes de ser quebrantado eleva-se o coração do homem; e diante da honra vai a humildade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 13,
+  "texto": "O que responde antes de ouvir, estultícia lhe é, e vergonha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 14,
+  "texto": "O espírito do homem susterá a sua enfermidade, mas ao espírito abatido quem levantará?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 15,
+  "texto": "O coração do entendido adquire o conhecimento, e o ouvido dos sábios busca o conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 16,
+  "texto": "O presente do homem lhe alarga o caminho e o leva diante dos grandes."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 17,
+  "texto": "O que primeiro começa o seu pleito justo é; porém vem o seu companheiro, e o examina."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 18,
+  "texto": "A sorte faz cessar os pleitos, e faz separação entre os poderosos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 19,
+  "texto": "O irmão ofendido é mais difícil de conquistar do que uma cidade forte; e as contendas são como os ferrolhos de um palácio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 20,
+  "texto": "Do fruto da boca de cada um se fartará o seu ventre: dos renovos dos seus lábios se fartará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 21,
+  "texto": "A morte e a vida estão no poder da língua; e aquele que a ama comerá do seu fruto."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 22,
+  "texto": "O que acha mulher acha o bem e alcança a benevolência do Senhor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 23,
+  "texto": "O pobre fala com rogos, mas o rico responde com durezas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 18,
+  "vers": 24,
+  "texto": "O homem que tem amigos haja-se amigavelmente, e há amigo mais chegado do que um irmão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 1,
+  "texto": "Melhor é o pobre que anda na sua sinceridade, do que o perverso de lábios e tolo:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 2,
+  "texto": "Assim como ficar a alma sem conhecimento não é bom, e o apressado nos pés peca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 3,
+  "texto": "A estultícia do homem perverterá o seu caminho, e o seu coração se irará contra o Senhor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 4,
+  "texto": "As riquezas granjeiam muitos amigos, mas ao pobre o seu próprio amigo o deixa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 5,
+  "texto": "A falsa testemunha não ficará inocente, e o que respira mentiras não escapará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 6,
+  "texto": "Muitos suplicam a face do príncipe, e cada um é amigo daquele que dá dádivas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 7,
+  "texto": "Todos os irmãos do pobre o aborrecem; quanto mais se alongarão deles os seus amigos! corre de após eles com palavras, que não servem de nada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 8,
+  "texto": "O que adquire entendimento ama a sua alma: o que guarda inteligência achará o bem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 9,
+  "texto": "A falsa testemunha não ficará inocente; e o que respira mentiras perecerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 10,
+  "texto": "Ao tolo não está bem o deleite; quanto menos ao servo dominar os príncipes!"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 11,
+  "texto": "O entendimento do homem retém a sua ira, e a sua glória é passar sobre a transgressão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 12,
+  "texto": "Como o bramido do filho do leão, é a indignação do rei; mas como o orvalho sobre a erva é a sua benevolência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 13,
+  "texto": "Grande miséria é para o pai o filho insensato, e um gotejar contínuo as contenções da mulher."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 14,
+  "texto": "A casa e a fazenda são a herança dos pais; porém do Senhor vem a mulher prudente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 15,
+  "texto": "A preguiça faz cair em profundo sono, e a alma enganadora padecerá fome."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 16,
+  "texto": "O que guardar o mandamento guardará a sua alma; porém o que desprezar os seus caminhos morrerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 17,
+  "texto": "Ao Senhor empresta o que se compadece do pobre, e ele lhe pagará o seu benefício."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 18,
+  "texto": "Castiga a teu filho enquanto há esperança, porém para o matar não alçarás a tua alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 19,
+  "texto": "O que é de grande indignação suportará o dano; porque se tu o livrares, ainda terás de tornar a fazê-lo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 20,
+  "texto": "Ouve o conselho, e recebe a correção, para que sejas sábio nos teus últimos dias."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 21,
+  "texto": "Muitos propósitos há no coração do homem, porém o conselho do Senhor permanecerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 22,
+  "texto": "O desejo do homem é a sua beneficência; porém o pobre é melhor do que o mentiroso."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 23,
+  "texto": "O temor do Senhor encaminha para a vida; aquele que o tem ficará satisfeito, e não o visitará mal nenhum."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 24,
+  "texto": "O preguiçoso esconde a sua mão no seio; enfada-se de torná-la à sua boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 25,
+  "texto": "Fere o escarnecedor, e o simples tomará aviso; repreende ao entendido, e aprenderá conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 26,
+  "texto": "O que aflige a seu pai, ou afugenta a sua mãe, filho é que traz vergonha e desonra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 27,
+  "texto": "Cessa, filho meu, ouvindo a instrução, de te desviares das palavras do conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 28,
+  "texto": "A testemunha de Belial escarnece do juízo, e a boca dos ímpios engole a iniquidade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 19,
+  "vers": 29,
+  "texto": "Preparados estão os juízos para os escarnecedores e açoites para as costas dos tolos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 1,
+  "texto": "O vinho é escarnecedor, a bebida forte alvoroçadora; e todo aquele que neles errar nunca será sábio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 2,
+  "texto": "Como o bramido do leão é o terror do rei, o que o provoca à ira peca contra a sua própria alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 3,
+  "texto": "Honra é do homem desviar-se do pleito, mas todo o tolo se entremete nele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 4,
+  "texto": "O preguiçoso não lavrará por causa do inverno, pelo que mendigará na sega, porém nada receberá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 5,
+  "texto": "Como as águas profundas é o conselho no coração do homem; mas o homem de inteligência o tirará para fora."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 6,
+  "texto": "Cada um da multidão dos homens apregoa a sua beneficência; porém o homem fiel, quem é o que o achará?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 7,
+  "texto": "O justo anda na sua sinceridade; bem-aventurados serão os seus filhos depois dele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 8,
+  "texto": "Assentando-se o rei no trono do juízo, com os seus olhos dissipa todo o mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 9,
+  "texto": "Quem pudera dizer: Purifiquei o meu coração, limpo estou de meu pecado!"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 10,
+  "texto": "Duas sortes de peso, e duas sortes de medida, são abominação ao Senhor, tanto uma como outra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 11,
+  "texto": "Até a criança se dará a conhecer pelas suas ações, se a sua obra será pura e reta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 12,
+  "texto": "O ouvido que ouve, e o olho que vê, o Senhor os fez a ambos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 13,
+  "texto": "Não ames o sono, para que não empobreças; abre os teus olhos, e te fartarás de pão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 14,
+  "texto": "Nada vale, nada vale, dirá o comprador, mas, indo-se, então se gabará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 15,
+  "texto": "Há ouro e abundância de rubis, mas os lábios do conhecimento são joia preciosa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 16,
+  "texto": "Quando alguém fica por fiador do estranho, toma-lhe a sua roupa, e o penhora pela estranha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 17,
+  "texto": "Suave é ao homem o pão de mentira, mas depois a sua boca se encherá de pedrinhas de areia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 18,
+  "texto": "Cada pensamento com conselho se confirma, e com conselhos prudentes faze a guerra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 19,
+  "texto": "O que anda murmurando descobre o segredo; pelo que com o que afaga com seus beiços não te entremetas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 20,
+  "texto": "O que a seu pai ou a sua mãe amaldiçoar, apagar-se-lhe-á a sua lâmpada em trevas negras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 21,
+  "texto": "Adquirindo-se apressadamente a herança no princípio, o seu fim não será bendito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 22,
+  "texto": "Não digas: Vingar-me-ei do mal: espera pelo Senhor, e ele te livrará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 23,
+  "texto": "Duas sortes de peso são abomináveis ao Senhor, e balanças enganosas não são boas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 24,
+  "texto": "Os passos do homem são dirigidos pelo Senhor: o homem, pois, como entenderá o seu caminho?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 25,
+  "texto": "Laço é para o homem engolir o que é santo; e, feitos os votos, então inquirir."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 26,
+  "texto": "O rei sábio dissipa os ímpios e torna sobre eles a roda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 27,
+  "texto": "A alma do homem é a lâmpada do Senhor, que esquadrinha todo o mais íntimo do ventre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 28,
+  "texto": "Benignidade e verdade guardam ao rei, e com benignidade sustém ele o seu trono."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 29,
+  "texto": "O ornato dos mancebos é a sua força: e a beleza dos velhos as cãs."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 20,
+  "vers": 30,
+  "texto": "Os vergões das feridas são a purificação dos maus, como também as pancadas que penetram até o mais íntimo do ventre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 1,
+  "texto": "Como ribeiros de águas, assim é o coração do rei na mão do Senhor; a tudo quanto quer o inclina."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 2,
+  "texto": "Todo o caminho do homem é reto aos seus olhos, mas o Senhor pondera os corações."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 3,
+  "texto": "Fazer justiça e juízo é mais aceito ao Senhor do que lhe oferecer sacrifício."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 4,
+  "texto": "Altivez dos olhos, e inchação de coração, e a lavoura dos ímpios é pecado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 5,
+  "texto": "Os pensamentos do diligente tendem só à abundância, porém os de todo o apressado tão somente à pobreza."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 6,
+  "texto": "Trabalhar por ajuntar tesouro com língua falsa é uma vaidade impelida daqueles que buscam a morte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 7,
+  "texto": "As rapinas dos ímpios os virão a destruir, porque recusam fazer a justiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 8,
+  "texto": "O caminho do homem é todo perverso e estranho, porém a obra do puro é reta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 9,
+  "texto": "Melhor é morar num canto do terraço, do que com a mulher contenciosa, e isso em casa em que mais companhia haja."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 10,
+  "texto": "A alma do ímpio deseja o mal: o seu próximo lhe não agrada aos seus olhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 11,
+  "texto": "Castigado o escarnecedor, o simples se torna sábio; e, ensinado o sábio, recebe o conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 12,
+  "texto": "Prudentemente considera o justo a casa do ímpio, quando Deus transtorna os ímpios para o mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 13,
+  "texto": "O que tapa o seu ouvido ao clamor do pobre ele também clamará e não será ouvido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 14,
+  "texto": "O presente que se dá em segredo abate a ira, e a dádiva no seio a grande indignação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 15,
+  "texto": "O fazer justiça é alegria para o justo, mas espanto para os que obram a iniquidade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 16,
+  "texto": "O homem, que anda errado do caminho do entendimento, na congregação dos mortos repousará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 17,
+  "texto": "Necessidade padecerá o que ama a galhofa; o que ama o vinho e o azeite nunca enriquecerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 18,
+  "texto": "O resgate do justo é o ímpio; o do reto o iníquo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 19,
+  "texto": "Melhor é morar numa terra deserta do que com a mulher contenciosa e iracunda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 20,
+  "texto": "Tesouro desejável e azeite há na casa do sábio, mas o homem insensato o devora."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 21,
+  "texto": "O que segue a justiça e a beneficência achará a vida, a justiça e a honra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 22,
+  "texto": "À cidade dos fortes sobe o sábio, e derruba a força da sua confiança."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 23,
+  "texto": "O que guarda a sua boca e a sua língua, guarda das angústias a sua alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 24,
+  "texto": "O soberbo e presumido, zombador é seu nome: trata com indignação e soberba."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 25,
+  "texto": "O desejo do preguiçoso o mata, porque as suas mãos recusam trabalhar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 26,
+  "texto": "Todo o dia deseja coisas de cobiçar, mas o justo dá, e nada retém."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 27,
+  "texto": "O sacrifício dos ímpios é abominação: quanto mais oferecendo-o com intenção maligna?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 28,
+  "texto": "A testemunha mentirosa perecerá, porém o homem que ouve com constância falará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 29,
+  "texto": "O homem ímpio endurece o seu rosto, mas o reto considera o seu caminho."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 30,
+  "texto": "Não há sabedoria, nem inteligência, nem conselho contra o Senhor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 21,
+  "vers": 31,
+  "texto": "O cavalo prepara-se para o dia da batalha, porém do Senhor vem a vitória."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 1,
+  "texto": "Mais digno de ser escolhido é o bom nome do que as muitas riquezas; e a graça é melhor do que a riqueza e o ouro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 2,
+  "texto": "O rico e o pobre se encontraram: a todos os fez o Senhor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 3,
+  "texto": "O avisado vê o mal, e esconde-se; mas os simples passam, e pagam a pena."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 4,
+  "texto": "O galardão da humildade com o temor do Senhor são riquezas, a honra e a vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 5,
+  "texto": "Espinhos e laços há no caminho do perverso; o que guarda a sua alma retira-se para longe dele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 6,
+  "texto": "Instrui ao menino conforme o seu caminho; e até quando envelhecer não se desviará dele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 7,
+  "texto": "O rico domina sobre os pobres, e o que toma emprestado servo é do que empresta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 8,
+  "texto": "O que semear a perversidade segará males; e a vara da sua indignação se acabará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 9,
+  "texto": "O que é de bons olhos será abençoado, porque deu do seu pão ao pobre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 10,
+  "texto": "Lança fora ao escarnecedor, e se irá a contenda; e cessará o pleito e a vergonha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 11,
+  "texto": "O que ama a pureza do coração, e tem graça nos seus lábios, seu amigo será o rei."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 12,
+  "texto": "Os olhos do Senhor conservam o conhecimento, mas as palavras do iníquo transtornará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 13,
+  "texto": "Diz o preguiçoso: Um leão está lá fora; serei morto no meio das ruas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 14,
+  "texto": "Cova profunda é a boca das mulheres estranhas; aquele contra quem o Senhor se irar, cairá nela."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 15,
+  "texto": "A estultícia está ligada no coração do menino, mas a vara da correção a afugentará dele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 16,
+  "texto": "O que oprime ao pobre para se engrandecer a si, ou o que dá ao rico, certamente empobrecerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 17,
+  "texto": "Inclina a tua orelha, e ouve as palavras dos sábios, e aplica o teu coração à minha ciência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 18,
+  "texto": "Porque é coisa suave, se as guardares nas tuas entranhas, se aplicares todas elas aos teus lábios."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 19,
+  "texto": "Para que a tua confiança esteja no Senhor: a ti tas faço saber hoje; tu também a outros as faze saber."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 20,
+  "texto": "Acaso não te escrevi excelentes coisas, acerca de todo o conselho e conhecimento?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 21,
+  "texto": "Para fazer-te saber a certeza das palavras da verdade, para que possas responder palavras de verdade aos que te enviarem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 22,
+  "texto": "Não roubes ao pobre, porque é pobre, nem atropeles na porta ao aflito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 23,
+  "texto": "Porque o Senhor defenderá a sua causa em juízo, e aos que os roubam lhes roubará a alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 24,
+  "texto": "Não acompanhes com o iracundo, nem andes com o homem colérico."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 25,
+  "texto": "Para que não aprendas as suas veredas, e tomes um laço para a tua alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 26,
+  "texto": "Não estejas entre os que dão a mão, e entre os que ficam por fiadores de dívidas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 27,
+  "texto": "Se não tens com que pagar, porque tirariam a tua cama de debaixo de ti?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 28,
+  "texto": "Não removas os limites antigos que fizeram teus pais."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 22,
+  "vers": 29,
+  "texto": "Viste a um homem ligeiro na sua obra? perante reis será posto: não será posto perante os de baixa sorte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 1,
+  "texto": "Quando te assentares a comer com um governador, atenta bem para o que se te pôs diante,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 2,
+  "texto": "E põe uma faca à tua garganta, se és homem de grande apetite."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 3,
+  "texto": "Não cobices os seus manjares gostosos, porque são pão de mentiras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 4,
+  "texto": "Não te canses para enriqueceres; dá de mão à tua prudência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 5,
+  "texto": "Acaso fitarás os teus olhos naquilo que não é nada? porque certamente se fará asas e voará ao céu como a águia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 6,
+  "texto": "Não comas o pão daquele que tem o olho maligno, nem cobices os seus manjares gostosos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 7,
+  "texto": "Porque, como imaginou na sua alma, te dirá: Come e bebe; porém o seu coração não estará contigo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 8,
+  "texto": "Vomitarias o bocado que comeste, e perderias as tuas suaves palavras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 9,
+  "texto": "Não fales aos ouvidos do tolo, porque desprezará a sabedoria das tuas palavras."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 10,
+  "texto": "Não removas os limites antigos, nem entres nas herdades dos órfãos,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 11,
+  "texto": "Porque o seu redentor é o Forte, que pleiteará a sua causa contra ti."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 12,
+  "texto": "Aplica à disciplina o teu coração, e os teus ouvidos às palavras do conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 13,
+  "texto": "Não retires a disciplina da criança, quando a fustigares com a vara; nem por isso morrerá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 14,
+  "texto": "Tu a fustigarás com a vara, e livrarás a sua alma do inferno."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 15,
+  "texto": "Filho meu, se o teu coração for sábio, alegrar-se-á o meu coração, sim, o meu próprio,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 16,
+  "texto": "E exultarão os meus rins, quando os teus lábios falarem coisas retas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 17,
+  "texto": "Não inveje aos pecadores o teu coração; antes sê no temor do Senhor todo o dia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 18,
+  "texto": "Porque deveras há um bom fim: não será cortada a tua expectação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 19,
+  "texto": "Ouve tu, filho meu, e sê sábio, e dirige no caminho o teu coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 20,
+  "texto": "Não estejas entre os beberrões de vinho, nem entre os comilões de carne."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 21,
+  "texto": "Porque o beberrão e o comilão empobrecerão; e a sonolência faz trazer os vestidos rotos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 22,
+  "texto": "Ouve a teu pai, que te gerou, e não desprezes a tua mãe, quando vier a envelhecer."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 23,
+  "texto": "Compra a verdade, e não a vendas: a sabedoria, e a disciplina, e a prudência."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 24,
+  "texto": "Grandemente se regozijará o pai do justo, e o que gerar a um sábio se alegrará nele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 25,
+  "texto": "Alegrem-se teu pai e tua mãe, e regozije-se a que te gerou."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 26,
+  "texto": "Dá-me, filho meu, o teu coração, e os teus olhos observem os meus caminhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 27,
+  "texto": "Porque cova profunda é a prostituta, e poço estreito a estranha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 28,
+  "texto": "Também ela, como um salteador, se põe a espreitar, e multiplica entre os homens os iníquos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 29,
+  "texto": "Para quem são os ais? para quem os pesares? para quem as pelejas? para quem as queixas? para quem as feridas sem causa? e para quem os olhos vermelhos?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 30,
+  "texto": "Para os que se demoram perto do vinho, para os que andam buscando bebida misturada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 31,
+  "texto": "Não olhes para o vinho quando se mostra vermelho, quando resplandece no copo e se escoa suavemente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 32,
+  "texto": "No seu fim morderá como a cobra, e como o basilisco picará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 33,
+  "texto": "Os teus olhos olharão para as mulheres estranhas, e o teu coração falará perversidades."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 34,
+  "texto": "E serás como o que dorme no meio do mar, e como o que dorme no topo do mastro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 23,
+  "vers": 35,
+  "texto": "E dirás: Espancaram-me, e não me doeu; maçaram-me, e não o senti; quando virei a despertar? ainda tornarei a buscá-la outra vez."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 1,
+  "texto": "Não tenhas inveja dos homens malignos, nem desejes estar com eles,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 2,
+  "texto": "Porque o seu coração medita a rapina, e os seus lábios falam a malícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 3,
+  "texto": "Com a sabedoria se edifica a casa, e com a inteligência se estabelece:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 4,
+  "texto": "E pelo conhecimento se encherão as câmaras de todas as substâncias preciosas e deleitáveis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 5,
+  "texto": "E o varão sábio é forte, e o varão de conhecimento consolida a força."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 6,
+  "texto": "Porque com conselhos prudentes tu farás a guerra; e há vitória na multidão dos conselheiros."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 7,
+  "texto": "É demasiadamente alta para o tolo toda a sabedoria; na porta não abrirá a sua boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 8,
+  "texto": "Aquele que cuida em fazer mal mestre de maus intentos o chamarão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 9,
+  "texto": "O pensamento do tolo é pecado, e é abominável aos homens o escarnecedor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 10,
+  "texto": "Se te mostrares frouxo no dia da angústia, a tua força será estreita."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 11,
+  "texto": "Livra aos que estão tomados para a morte, e aos que levam para matança, se os poderes retirar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 12,
+  "texto": "Se disseres: Eis que o não sabemos: acaso aquele que pondera os corações não o entenderá? e aquele que atenta para a tua alma não o saberá? porque pagará ao homem conforme a sua obra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 13,
+  "texto": "Come mel, meu filho, porque é bom, e o favo de mel é doce ao teu paladar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 14,
+  "texto": "Tal será o conhecimento da sabedoria para a tua alma: se a achares, haverá para ti galardão, e não será cortada a tua expectação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 15,
+  "texto": "Não espies a habitação do justo, ó ímpio, nem assoles a sua câmara."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 16,
+  "texto": "Porque sete vezes cairá o justo, e se levantará; mas os ímpios tropeçarão no mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 17,
+  "texto": "Quando cair o teu inimigo, não te alegres, nem quando tropeçar se regozije o teu coração."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 18,
+  "texto": "Para que o Senhor o não veja, e seja mau aos seus olhos, e desvie dele a sua ira."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 19,
+  "texto": "Não te indignes acerca dos malfeitores, nem tenhas inveja dos ímpios,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 20,
+  "texto": "Porque o maligno não terá galardão, e a lâmpada dos ímpios se apagará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 21,
+  "texto": "Teme ao Senhor, filho meu, e ao rei, e não te entremetas com os que buscam mudança."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 22,
+  "texto": "Porque de repente se levantará a sua perdição, e a ruína deles ambos quem a sabe?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 23,
+  "texto": "Também estes são provérbios dos sábios: Ter respeito a pessoas no juízo não é bom."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 24,
+  "texto": "O que disser ao ímpio: Justo és: os povos o amaldiçoarão, as nações o detestarão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 25,
+  "texto": "Mas para os que o repreenderem haverá delícias, e sobre eles virá a bênção do bem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 26,
+  "texto": "Beijados serão os lábios do que responde com palavras retas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 27,
+  "texto": "Prepara de fora a tua obra, e aparelha-a no campo, e então edifica a tua casa."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 28,
+  "texto": "Não sejas testemunha sem causa contra o teu próximo; porque enganarias com os teus beiços?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 29,
+  "texto": "Não digas: Como ele me fez a mim, assim o farei eu a ele: pagarei a cada um segundo a sua obra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 30,
+  "texto": "Passei pelo campo do preguiçoso, e junto à vinha do homem falto de entendimento;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 31,
+  "texto": "E eis que toda estava cheia de cardos, e a sua superfície coberta de ortigas, e a sua parede de pedra estava derribada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 32,
+  "texto": "O que tendo eu visto, o tomei no coração, e, vendo-o, recebi instrução."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 33,
+  "texto": "Um pouco de sono, adormecendo um pouco; encruzando as mãos outro pouco, para estar deitado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 24,
+  "vers": 34,
+  "texto": "Assim te sobrevirá a tua pobreza como um caminhante, e a tua necessidade como um homem armado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 1,
+  "texto": "Também estes são provérbios de Salomão, os quais transcreveram os homens de Ezequias, rei de Judá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 2,
+  "texto": "A glória de Deus é encobrir o negócio; mas a glória dos reis esquadrinhar o negócio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 3,
+  "texto": "Para a altura dos céus, e para a profundeza da terra, e para o coração dos reis, não há investigação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 4,
+  "texto": "Tira da prata as escórias, e sairá vaso para o fundidor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 5,
+  "texto": "Tira o ímpio da presença do rei, e o seu trono se afirmará na justiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 6,
+  "texto": "Não te glories na presença do rei, nem te ponhas no lugar dos grandes;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 7,
+  "texto": "Porque melhor é que te digam: Sobe aqui; do que seres humilhado diante do príncipe que já viram os teus olhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 8,
+  "texto": "Não saias depressa a litigar, para que depois ao fim não saibas que fazer, podendo-te confundir o teu próximo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 9,
+  "texto": "Pleiteia o teu pleito com o teu próximo, e não descubras o segredo de outro:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 10,
+  "texto": "Para que não te desonre o que o ouvir, e a tua infâmia se não aparte de ti."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 11,
+  "texto": "Como maçãs de ouro em salvas de prata, assim é a palavra dita a seu tempo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 12,
+  "texto": "Como pendentes de ouro e gargantilhas de ouro fino, assim é o sábio repreensor para o ouvido ouvinte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 13,
+  "texto": "Como frieza de neve no tempo da sega, assim é o mensageiro fiel para com os que o enviam; porque recreia a alma de seu senhor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 14,
+  "texto": "Como nuvens e ventos que não trazem chuva, assim é o homem que se gaba falsamente de dádivas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 15,
+  "texto": "Pela longanimidade se persuade o príncipe, e a língua branda quebranta os ossos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 16,
+  "texto": "Achaste mel? come o que te basta; para que porventura não te fartes dele, e o venhas a vomitar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 17,
+  "texto": "Retira o teu pé da casa do teu próximo; para que se não enfade de ti, e te aborreça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 18,
+  "texto": "Martelo, e espada, e flecha aguda é o homem que diz falso testemunho contra o seu próximo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 19,
+  "texto": "Como dente quebrado, e pé desengonçado, é a confiança no desleal, no tempo da angústia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 20,
+  "texto": "O que canta canções ao coração aflito é como aquele que despe o vestido num dia de frio, e como vinagre sobre salitre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 21,
+  "texto": "Se o que te aborrece tiver fome, dá-lhe pão para comer; e se tiver sede, dá-lhe água para beber;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 22,
+  "texto": "Porque assim brasas lhe amontoarás sobre a cabeça; e o Senhor to pagará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 23,
+  "texto": "O vento norte afugenta a chuva, e a face irada a língua fingida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 24,
+  "texto": "Melhor é morar num canto do terraço, do que com a mulher contenciosa, e isso em casa em que mais companhia haja."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 25,
+  "texto": "Como água fria à alma cansada, tais são as boas novas de terra remota."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 26,
+  "texto": "Como fonte turva, e manancial corrupto, assim é o justo que cai diante do ímpio."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 27,
+  "texto": "Comer muito mel não é bom; assim a pesquisa da própria glória não é glória."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 25,
+  "vers": 28,
+  "texto": "Como a cidade derribada, sem muro, assim é o homem que não pode conter o seu espírito."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 1,
+  "texto": "Como a neve no verão, e como a chuva na sega, assim não convém ao louco a honra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 2,
+  "texto": "Como ao pássaro o vaguear, como à andorinha o voar, assim a maldição sem causa não virá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 3,
+  "texto": "O açoite para o cavalo, o freio para o jumento, e a vara para as costas dos tolos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 4,
+  "texto": "Não respondas ao tolo segundo a sua estultícia; para que também te não faças semelhante a ele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 5,
+  "texto": "Responde ao tolo segundo a sua estultícia; para que não seja sábio aos seus olhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 6,
+  "texto": "Os pés corta, e o dano bebe, quem manda mensagens pela mão de um tolo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 7,
+  "texto": "Como as pernas do coxo, que pendem frouxas, assim é o provérbio na boca dos tolos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 8,
+  "texto": "Como o que ata a pedra preciosa na funda, assim é aquele que dá honra ao tolo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 9,
+  "texto": "Como o espinho que entra na mão do bêbado, assim é o provérbio na boca dos tolos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 10,
+  "texto": "Os grandes molestam a todos, e alugam os tolos e transgressores."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 11,
+  "texto": "Como o cão que torna ao seu vômito, assim é o tolo que reitera a sua estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 12,
+  "texto": "Tens visto a um homem que é sábio a seus próprios olhos? maior esperança há do tolo do que dele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 13,
+  "texto": "Diz o preguiçoso: Um leão está no caminho; um leão está nas ruas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 14,
+  "texto": "Como a porta se revolve nos seus gonzos, assim o preguiçoso na sua cama."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 15,
+  "texto": "O preguiçoso esconde a sua mão no seio: enfada-se de torná-la à sua boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 16,
+  "texto": "Mais sábio é o preguiçoso a seus olhos do que sete homens que bem respondem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 17,
+  "texto": "O que, passando, se entremete em pleito alheio é como aquele que toma um cão pelas orelhas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 18,
+  "texto": "Como o louco que lança de si faíscas, flechas, e mortandades,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 19,
+  "texto": "Assim é o homem que engana o seu próximo, e diz: Não o fiz eu por brincar?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 20,
+  "texto": "Sem lenha, o fogo se apagará; e, não havendo murmurador, cessará a contenda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 21,
+  "texto": "Como o carvão é para as brasas, e a lenha para o fogo, assim é o homem contencioso para acender rixas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 22,
+  "texto": "As palavras do murmurador são como as palavras do espancado, e elas descem ao íntimo do ventre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 23,
+  "texto": "Como o caco coberto de escórias de prata, assim são os lábios ardentes com o coração maligno."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 24,
+  "texto": "Aquele que aborrece se contrafaz pelos seus beiços, mas no seu interior encobre o engano."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 25,
+  "texto": "Quando te suplicar com a sua voz, não te fies nele, porque sete abominações há no seu coração,"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 26,
+  "texto": "Cujo ódio se encobre com engano; a sua malícia se descobrirá na congregação."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 27,
+  "texto": "O que cava uma cova nela cairá; e o que revolve a pedra esta sobre ele tornará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 26,
+  "vers": 28,
+  "texto": "A língua falsa aborrece aos que ela aflige, e a boca lúbrica obra a ruína."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 1,
+  "texto": "Não presumas do dia de amanhã, porque não sabes o que parirá o dia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 2,
+  "texto": "Louve-te o estranho, e não a tua boca, o estrangeiro e não os teus lábios."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 3,
+  "texto": "Pesada é a pedra, e a areia é carregada; porém a ira do insensato é mais pesada do que elas ambas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 4,
+  "texto": "Cruel é o furor e a impetuosa ira, mas quem parará perante a inveja?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 5,
+  "texto": "Melhor é a repreensão aberta do que o amor encoberto."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 6,
+  "texto": "Fiéis são as feridas feitas pelo que ama, mas os beijos do que aborrece são enganosos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 7,
+  "texto": "A alma farta pisa o favo de mel, mas à alma faminta todo o amargo é doce."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 8,
+  "texto": "Qual é a ave que vagueia do seu ninho, tal é o homem que anda vagueando do seu lugar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 9,
+  "texto": "O óleo e o perfume alegram o coração: assim a doença do amigo de alguém com o conselho cordial."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 10,
+  "texto": "Não deixes a teu amigo, nem ao amigo de teu pai, nem entres na casa de teu irmão no dia da tua adversidade: melhor é o vizinho de perto do que o irmão ao longe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 11,
+  "texto": "Sê sábio, filho meu, e alegra o meu coração; para que tenha alguma coisa que responder àquele que me desprezar."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 12,
+  "texto": "O avisado vê o mal, e esconde-se; mas os simples passam e pagam a pena."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 13,
+  "texto": "Quando alguém fica por fiador do estranho, toma-lhe tu a sua roupa; e o penhora pela estranha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 14,
+  "texto": "O que bendiz ao seu amigo em alta voz, madrugando pela manhã, por maldição se lhe contará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 15,
+  "texto": "O gotejar contínuo no dia de grande chuva, e a mulher contenciosa, uma e outra são semelhantes."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 16,
+  "texto": "Todos os que a esconderem esconderão o vento: e o óleo da sua destra clama."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 17,
+  "texto": "Como o ferro com o ferro se aguça, assim o homem aguça o rosto do seu amigo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 18,
+  "texto": "O que guarda a figueira comerá do seu fruto; e o que atenta para seu senhor, será honrado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 19,
+  "texto": "Como na água o rosto corresponde ao rosto, assim o coração do homem ao homem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 20,
+  "texto": "Como o inferno e a perdição nunca se fartam, assim os olhos do homem nunca se fartam."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 21,
+  "texto": "Como o crisol é para a prata, e o forno para o ouro, assim se prova o homem pelos louvores."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 22,
+  "texto": "Ainda quando pisares o tolo com uma mão de gral entre grãos de cevada pilada, não se irá dele a sua estultícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 23,
+  "texto": "Procura conhecer o estado das tuas ovelhas: põe o teu coração sobre o gado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 24,
+  "texto": "Porque o tesouro não dura para sempre: ou durará a coroa de geração em geração?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 25,
+  "texto": "Quando se mostrar a erva, e aparecerem os renovos, então ajunta as ervas dos montes."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 26,
+  "texto": "Os cordeiros serão para te vestires, e os bodes para o preço do campo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 27,
+  "vers": 27,
+  "texto": "E a abastança do leite das cabras para o teu sustento, para sustento da tua casa, e para sustento das tuas criadas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 1,
+  "texto": "Fogem os ímpios, sem que ninguém os persiga; mas qualquer justo está confiado como o filho do leão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 2,
+  "texto": "Pela transgressão da terra são muitos os seus príncipes, mas por homens prudentes e entendidos a sua continuação será prolongada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 3,
+  "texto": "O homem pobre que oprime aos pobres é como chuva impetuosa, com que há falta de pão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 4,
+  "texto": "Os que deixam a lei louvam o ímpio; porém os que guardam a lei pelejam contra eles."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 5,
+  "texto": "Os homens maus não entendem o juízo, mas os que buscam ao Senhor entendem tudo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 6,
+  "texto": "Melhor é o pobre que anda na sua sinceridade do que o perverso de caminhos, ainda que seja rico."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 7,
+  "texto": "O que guarda a lei é filho entendido, mas o companheiro dos comilões envergonha a seu pai."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 8,
+  "texto": "O que aumenta a sua fazenda com usura e onzena, o ajunta para o que se compadece do pobre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 9,
+  "texto": "O que desvia os seus ouvidos de ouvir a lei até a sua oração será abominável."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 10,
+  "texto": "O que faz com que os retos errem num mau caminho ele mesmo cairá na sua cova: mas os bons herdarão o bem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 11,
+  "texto": "O homem rico é sábio aos seus próprios olhos, mas o pobre que é entendido o esquadrinha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 12,
+  "texto": "Quando os justos exultam, grande é a glória; mas quando os ímpios sobem, os homens se andam escondendo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 13,
+  "texto": "O que encobre as suas transgressões nunca prosperará, mas o que as confessa e deixa alcançará misericórdia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 14,
+  "texto": "Bem-aventurado o homem que continuamente teme: mas o que endurece o seu coração virá a cair no mal."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 15,
+  "texto": "Como leão bramante, e urso faminto, assim é o ímpio que domina sobre um povo pobre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 16,
+  "texto": "O príncipe falto de inteligência também multiplica as opressões, mas o que aborrece a avareza prolongará os seus dias."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 17,
+  "texto": "O homem carregado do sangue de qualquer pessoa fugirá até à cova: ninguém o retenha."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 18,
+  "texto": "O que anda sinceramente salvar-se-á, mas o perverso em seus caminhos cairá logo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 19,
+  "texto": "O que lavrar a sua terra virá a fartar-se de pão, mas o que segue a ociosos se fartará de pobreza."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 20,
+  "texto": "O homem fiel abundará em bênçãos, mas o que se apressa a enriquecer não será inocente."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 21,
+  "texto": "Ter respeito à aparência de pessoas não é bom, porque até por um bocado de pão prevaricará o homem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 22,
+  "texto": "O que se apressa a enriquecer é homem de mau olho, porém não sabe que há de vir sobre ele a pobreza."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 23,
+  "texto": "O que repreende ao homem depois achará mais favor do que aquele que lisonjeia com a língua."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 24,
+  "texto": "O que rouba a seu pai, ou a sua mãe, e diz: Não há transgressão; companheiro é do homem dissipador."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 25,
+  "texto": "O altivo de ânimo levanta contendas, mas o que confia no Senhor engordará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 26,
+  "texto": "O que confia no seu coração é insensato, mas o que anda em sabedoria ele escapará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 27,
+  "texto": "O que dá ao pobre não terá necessidade, mas o que esconde os seus olhos terá muitas maldições."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 28,
+  "vers": 28,
+  "texto": "Quando os ímpios se elevam, os homens se andam escondendo, mas quando perecem, os justos se multiplicam."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 1,
+  "texto": "O homem que muitas vezes repreendido endurece a cerviz de repente será quebrantado sem que haja cura."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 2,
+  "texto": "Quando os justos se engrandecem, o povo se alegra, mas quando o ímpio domina o povo suspira."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 3,
+  "texto": "O homem que ama a sabedoria alegra a seu pai, mas o companheiro de prostitutas desperdiça a fazenda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 4,
+  "texto": "O rei com juízo sustém a terra, mas o amigo de peitas a transtorna."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 5,
+  "texto": "O homem que lisonjeia a seu próximo, arma uma rede aos seus passos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 6,
+  "texto": "Na transgressão do homem mau há laço, mas o justo jubila e se alegra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 7,
+  "texto": "Informa-se o justo da causa dos pobres, mas o ímpio não compreende o conhecimento."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 8,
+  "texto": "Os homens escarnecedores abrasam a cidade, mas os sábios desviam a ira."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 9,
+  "texto": "O homem sábio que pleiteia com o tolo, quer se turbe quer se ria, não terá descanso."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 10,
+  "texto": "Os homens sanguinolentos aborrecem ao sincero, mas os retos procuram o seu bem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 11,
+  "texto": "Todo o seu espírito profere o tolo, mas o sábio o encobre e reprime."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 12,
+  "texto": "O governador que dá atenção às palavras mentirosas, achará que todos os seus servos são ímpios."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 13,
+  "texto": "O pobre e o usurário se encontram, e o Senhor ilumina os olhos de ambos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 14,
+  "texto": "O rei, que julga os pobres conforme a verdade, firmará o seu trono para sempre."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 15,
+  "texto": "A vara e a repreensão dão sabedoria, mas o rapaz entregue a si mesmo envergonha a sua mãe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 16,
+  "texto": "Quando os ímpios se multiplicam, multiplicam-se as transgressões, mas os justos verão a sua queda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 17,
+  "texto": "Castiga a teu filho, e te fará descansar; e dará delícias à tua alma."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 18,
+  "texto": "Não havendo profecia, o povo fica dissoluto; porém o que guarda a lei esse é bem-aventurado:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 19,
+  "texto": "O servo se não emendará com palavras, porque, ainda que te entenda, todavia não responderá."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 20,
+  "texto": "Tens visto um homem arremessado nas suas palavras? maior esperança há de um tolo do que dele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 21,
+  "texto": "Quando alguém cria delicadamente o seu servo desde a mocidade, por derradeiro quererá ser seu filho."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 22,
+  "texto": "O homem iracundo levanta contendas; e o furioso multiplica as transgressões."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 23,
+  "texto": "A soberba do homem o abaterá, mas o humilde de espírito reterá a glória."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 24,
+  "texto": "O que tem parte com o ladrão aborrece a sua própria alma: ouve maldições, e não o denuncia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 25,
+  "texto": "O temor do homem armará laços, mas o que confia no Senhor será posto em alto retiro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 26,
+  "texto": "Muitos buscam a face do príncipe, mas o juízo de cada um vem do Senhor."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 29,
+  "vers": 27,
+  "texto": "Abominação é para os justos o homem iníquo, mas abominação é para o ímpio o de retos caminhos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 1,
+  "texto": "Palavras de Agur, filho de Jaque, a profecia: disse este varão a Itiel; a Itiel e a Ucal:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 2,
+  "texto": "Na verdade que eu sou mais brutal do que ninguém, não tenho o entendimento do homem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 3,
+  "texto": "Nem aprendi a sabedoria, nem conheci o conhecimento dos santos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 4,
+  "texto": "Quem subiu ao céu e desceu? quem encerrou os ventos nos seus punhos? quem amarrou as águas num pano? quem estabeleceu todas as extremidades da terra? qual é o seu nome? e qual é o nome de seu filho? se é que o sabes?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 5,
+  "texto": "Toda a palavra de Deus é pura; escudo é para os que confiam nele."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 6,
+  "texto": "Nada acrescentes às suas palavras, para que não te repreenda e sejas achado mentiroso."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 7,
+  "texto": "Duas coisas te pedi; não mas negues, antes que morra:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 8,
+  "texto": "Alonga de mim a vaidade e a palavra mentirosa; não me dês nem a pobreza nem a riqueza: mantém-me do pão da minha porção acostumada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 9,
+  "texto": "Para que acaso de farto te não negue, e diga: Quem é o Senhor? ou que, empobrecendo, não venha a furtar, e lance mão do nome de Deus."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 10,
+  "texto": "Não calunies o servo diante de seu senhor, para que te não amaldiçoe e fiques culpado."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 11,
+  "texto": "Há uma geração que amaldiçoa a seu pai, e que não bendiz a sua mãe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 12,
+  "texto": "Há uma geração que é pura aos seus olhos, e que nunca foi lavada da sua imundícia."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 13,
+  "texto": "Há uma geração cujos olhos são altivos, e as suas pálpebras levantadas para cima."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 14,
+  "texto": "Há uma geração cujos dentes são espadas, e cujos queixais são facas, para consumirem da terra os aflitos, e os necessitados de entre os homens."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 15,
+  "texto": "A sanguessuga tem duas filhas, a saber: Dá, Dá. Estas três coisas nunca se fartam; e quatro nunca dizem: Basta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 16,
+  "texto": "A sepultura; a madre estéril; a terra que se não farta de água; e o fogo nunca diz: Basta."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 17,
+  "texto": "Os olhos que zombam do pai, ou desprezam a obediência da mãe, corvos do ribeiro os arrancarão e os pintãos da águia os comerão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 18,
+  "texto": "Estas três coisas me maravilham; e quatro há que não conheço:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 19,
+  "texto": "O caminho da águia no céu; o caminho da cobra na penha; o caminho do navio no meio do mar; e o caminho do homem com uma virgem."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 20,
+  "texto": "Tal é o caminho da mulher adúltera: ela come, e limpa a sua boca, e diz: Não cometi maldade."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 21,
+  "texto": "Por três coisas se alvoroça a terra: e por quatro, que não pode suportar:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 22,
+  "texto": "Pelo servo, quando reina; e pelo tolo, quando anda farto de pão;"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 23,
+  "texto": "Pela mulher aborrecida, quando se casa; e pela serva, quando ficar herdeira da sua senhora."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 24,
+  "texto": "Estas quatro coisas são das mais pequenas da terra, porém sábias, bem providas de sabedoria:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 25,
+  "texto": "As formigas são um povo impotente; todavia no verão preparam a sua comida:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 26,
+  "texto": "Os coelhos são um povo débil; e contudo põem a sua casa na penha:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 27,
+  "texto": "Os gafanhotos não têm rei; e contudo todos saem, e em bandos se repartem:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 28,
+  "texto": "A aranha apanha com as mãos, e está nos paços dos reis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 29,
+  "texto": "Estas três têm um bom andar, e quatro que passeiam mui bem:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 30,
+  "texto": "O leão, o mais forte entre os animais, que por ninguém torna atrás:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 31,
+  "texto": "O cavalo de guerra, bem cingido pelos lombos; e o bode; e o rei a quem se não pode resistir."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 32,
+  "texto": "Se obraste loucamente, elevando-te, e se imaginaste o mal, põe a mão na boca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 30,
+  "vers": 33,
+  "texto": "Porque o espremer do leite produz manteiga, e o espremer do nariz produz sangue, e o espremer da ira produz contenda."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 1,
+  "texto": "Palavras do rei Lemuel: a profecia com que lhe ensinou a sua mãe."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 2,
+  "texto": "Como, filho meu? e como, ó filho do meu ventre? e como, ó filho das minhas promessas?"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 3,
+  "texto": "Não dês às mulheres a tua força, nem os teus caminhos às que destroem os reis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 4,
+  "texto": "Não é dos reis, ó Lemuel, não é dos reis beber vinho, nem dos príncipes desejar bebida forte."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 5,
+  "texto": "Para que não bebam, e se esqueçam do estatuto, e pervertam o juízo de todos os aflitos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 6,
+  "texto": "Dai bebida forte aos que perecem, e o vinho aos amargosos de espírito:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 7,
+  "texto": "Para que bebam, e se esqueçam da sua pobreza, e do seu trabalho não se lembrem mais."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 8,
+  "texto": "Abre a tua boca a favor do mudo, pelo direito de todos que vão perecendo."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 9,
+  "texto": "Abre a tua boca; julga retamente; e faze justiça aos pobres e aos necessitados."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 10,
+  "texto": "Álefe. Mulher virtuosa quem a achará? porque a sua valia muito excede a de rubis."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 11,
+  "texto": "Bete. O coração do seu marido está nela tão confiado que fazenda lhe não faltará."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 12,
+  "texto": "Gimel. Ela lhe faz bem, e não mal, todos os dias da sua vida."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 13,
+  "texto": "Dalete. Busca lã e linho, e trabalha com a indústria de suas mãos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 14,
+  "texto": "He. É como o navio de mercador; de longe traz o seu pão."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 15,
+  "texto": "Vau. Ainda até de noite se levanta, e dá mantimento à sua casa, e ordinária porção às suas servas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 16,
+  "texto": "Zain. Considera uma herdade, e adquire-a; planta uma vinha do fruto de suas mãos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 17,
+  "texto": "Het. Cinge os seus lombos de força, e corrobora os seus braços."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 18,
+  "texto": "Tet. Prova e vê que é boa a sua mercância; e a sua lâmpada não se apaga de noite."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 19,
+  "texto": "Jod. Estende as suas mãos ao fuso, e as palmas das suas mãos pegam na roca."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 20,
+  "texto": "Caf. Abre a sua mão ao aflito; e ao necessitado estende as suas mãos."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 21,
+  "texto": "Lamed. Não temerá, por causa da neve, por sua casa, porque toda a sua casa anda forrada de roupa dobrada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 22,
+  "texto": "Mem. Faz para si tapeçaria; de linho fino e púrpura é o seu vestido."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 23,
+  "texto": "Nun. Conhece-se o seu marido nas portas, quando se assenta com os anciãos da terra."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 24,
+  "texto": "Samech. Faz panos de linho fino, e vende-os, e dá cintas aos mercadores."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 25,
+  "texto": "Ain. A força e a glória são os seus vestidos, e ri-se do dia futuro."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 26,
+  "texto": "Pé. Abre a sua boca com sabedoria, e a lei da beneficência está na sua língua."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 27,
+  "texto": "Tsade. Atenta pelos passos de sua casa, e não come o pão da preguiça."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 28,
+  "texto": "Kof. Levantam-se seus filhos, prezam-na por bem-aventurada; como também seu marido, que a louva, dizendo:"
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 29,
+  "texto": "Res. Muitas filhas obraram virtuosamente; porém tu a todas as sobrepujas."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 30,
+  "texto": "Sin. Enganosa é a graça e vaidade a formosura, mas a mulher que teme ao Senhor essa será louvada."
+ },
+ {
+  "livro": "Provérbios",
+  "cap": 31,
+  "vers": 31,
+  "texto": "Tau. Dai-lhe do fruto das suas mãos, e louvem-na nas portas as suas obras."
+ }
+]

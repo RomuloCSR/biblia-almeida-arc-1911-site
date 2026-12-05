@@ -1,0 +1,932 @@
+[
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 1,
+  "texto": "Paulo, apóstolo de Jesus Cristo, pela vontade de Deus, aos santos que estão em Éfeso, e fiéis em Cristo Jesus."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 2,
+  "texto": "A vós graça, e paz da parte de Deus nosso Pai e do Senhor Jesus Cristo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 3,
+  "texto": "Bendito o Deus e Pai de nosso Senhor Jesus Cristo, o qual nos abençoou com todas as bênçãos espirituais nos lugares celestiais em Cristo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 4,
+  "texto": "Como nos elegeu nele antes da fundação do mundo, para que fôssemos santos e irrepreensíveis diante dele em caridade;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 5,
+  "texto": "E nos predestinou para filhos de adoção por Jesus Cristo para si mesmo, segundo o beneplácito de sua vontade,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 6,
+  "texto": "Para louvor da glória da sua graça, pela qual nos fez agradáveis a si no Amado."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 7,
+  "texto": "Em quem temos a redenção pelo seu sangue, a saber, a remissão das ofensas, segundo as riquezas da sua graça."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 8,
+  "texto": "Que ele fez abundar para conosco em toda a sabedoria e prudência;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 9,
+  "texto": "Descobrindo-nos o mistério da sua vontade, segundo o seu beneplácito, que propusera em si mesmo,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 10,
+  "texto": "Para tornar a congregar em Cristo todas as coisas, na dispensação da plenitude dos tempos, tanto as que estão nos céus como as que estão na terra,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 11,
+  "texto": "Nele, digo, em quem também fomos feitos herança, havendo sido predestinados, conforme o propósito daquele que faz todas as coisas, segundo o conselho da sua vontade;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 12,
+  "texto": "Para que fôssemos para louvor da sua glória, nós, os que primeiro esperamos em Cristo,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 13,
+  "texto": "Em quem também vós estais, depois que ouvistes a palavra da verdade, a saber, o evangelho da vossa salvação, no qual também, havendo crido, fostes selados com o Espírito Santo da promessa."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 14,
+  "texto": "O qual é o penhor da nossa herança, para redenção da possessão de Deus, para louvor da sua glória."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 15,
+  "texto": "Pelo que, ouvindo eu também a fé que entre vós há no Senhor Jesus, e a caridade para com todos os santos,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 16,
+  "texto": "Não cesso de dar graças a Deus por vós, lembrando-me de vós nas minhas orações;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 17,
+  "texto": "Para que o Deus de nosso Senhor Jesus Cristo, o Pai da glória, vos dê em seu conhecimento o espírito de sabedoria e de revelação;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 18,
+  "texto": "Iluminados os olhos de vosso entendimento, para que saibais qual seja a esperança da sua vocação, e quais as riquezas da glória da sua herança nos santos;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 19,
+  "texto": "E qual seja a sobre-excelente grandeza do seu poder em nós, os que cremos, segundo a operação da força do seu poder,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 20,
+  "texto": "A qual operou em Cristo, ressuscitando-o dos mortos, e o colocou à sua direita nos céus,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 21,
+  "texto": "Sobre todo o principado, e poder, e potestade, e domínio e todo o nome que se nomeia, não só neste século, mas também no vindouro;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 22,
+  "texto": "E sujeitou todas as coisas a seus pés, e sobre todas as coisas o constituiu por cabeça da igreja,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 1,
+  "vers": 23,
+  "texto": "A qual é o seu corpo, a plenitude daquele que cumpre tudo em todos."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 1,
+  "texto": "E vos vivificou, estando vós mortos pelas ofensas e pecados,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 2,
+  "texto": "Em que de antes andastes segundo o curso deste mundo, segundo o príncipe da potestade do ar, do espírito que agora opera nos filhos da desobediência."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 3,
+  "texto": "Entre os quais todos nós também de antes andávamos nos desejos da nossa carne, fazendo a vontade da carne e dos pensamentos; e éramos por natureza filhos da ira, como os outros também."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 4,
+  "texto": "Porque Deus, que é riquíssimo em misericórdia, pelo seu muito amor com que nos amou,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 5,
+  "texto": "Estando nós ainda mortos em nossas ofensas, nos vivificou juntamente com Cristo (pela graça sois salvos),"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 6,
+  "texto": "E nos ressuscitou juntamente, e nos fez assentar juntamente nos céus, em Cristo Jesus;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 7,
+  "texto": "Para mostrar nos séculos vindouros as abundantes riquezas da sua graça, pela sua benignidade para conosco em Cristo Jesus."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 8,
+  "texto": "Porque pela graça sois salvos, por meio da fé; e isto não vem de vós; é dom de Deus."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 9,
+  "texto": "Não vem das obras, para que ninguém se glorie."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 10,
+  "texto": "Porque somos feitura sua, criados em Cristo Jesus para as boas obras, as quais Deus preparou para que andássemos nelas."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 11,
+  "texto": "Portanto, lembrai-vos de que vós de antes éreis gentios na carne, e chamados incircuncisão pelos que na carne se chamam circuncisão feita pela mão dos homens;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 12,
+  "texto": "Que naquele tempo estáveis sem Cristo, separados da comunidade de Israel, e estranhos aos concertos da promessa, não tendo esperança, e sem Deus no mundo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 13,
+  "texto": "Mas agora em Cristo Jesus, vós, que de antes estáveis longe, já pelo sangue de Cristo chegastes perto."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 14,
+  "texto": "Porque ele é a nossa paz, o qual de ambos os povos fez um; e, derribando a parede de separação que estava no meio,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 15,
+  "texto": "Na sua carne desfez a inimizade, a saber, a lei dos mandamentos, que consistia em tradições, para criar em si mesmo os dois em um novo homem, fazendo a paz,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 16,
+  "texto": "E pela cruz reconciliar com Deus a ambos em um corpo, matando nela as inimizades."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 17,
+  "texto": "E, vindo, ele evangelizou a paz, a vós que estáveis longe, e aos que estavam perto;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 18,
+  "texto": "Porque por ele ambos temos acesso em um mesmo Espírito ao Pai."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 19,
+  "texto": "Assim que já não sois estrangeiros, nem forasteiros, mas concidadãos dos santos e domésticos de Deus;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 20,
+  "texto": "Edificados sobre o fundamento dos apóstolos e dos profetas, de que Jesus Cristo é a principal pedra da esquina;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 21,
+  "texto": "No qual todo o edifício, bem ajustado, cresce para templo santo no Senhor."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 2,
+  "vers": 22,
+  "texto": "No qual também vós juntamente sois edificados para morada de Deus em Espírito."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 1,
+  "texto": "Por esta causa eu, Paulo, sou o prisioneiro de Jesus Cristo por vós, os gentios;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 2,
+  "texto": "Se é que tendes ouvido a dispensação da graça de Deus, que para convosco me foi dada;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 3,
+  "texto": "Como me foi este mistério manifestado pela revelação (como acima em poucas palavras vos escrevi;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 4,
+  "texto": "Pelo que, lendo, podeis entender a minha ciência neste mistério de Cristo),"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 5,
+  "texto": "O qual noutros séculos não foi manifestado aos filhos dos homens, como agora é revelado pelo Espírito aos seus santos apóstolos e profetas;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 6,
+  "texto": "A saber, que os gentios são coerdeiros, e de um mesmo corpo, e participantes da sua promessa em Cristo pelo evangelho;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 7,
+  "texto": "Do qual sou feito ministro, pelo dom da graça de Deus, que me foi dado segundo a operação do seu poder."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 8,
+  "texto": "A mim, o mínimo de todos os santos, me foi dada esta graça de anunciar entre os gentios, por meio do evangelho, as riquezas incompreensíveis de Cristo,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 9,
+  "texto": "E mostrar a todos qual seja a comunhão do mistério, que desde todos os séculos esteve oculto em Deus, que por Cristo Jesus criou todas as coisas;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 10,
+  "texto": "Para que agora pela igreja a multiforme sabedoria de Deus seja manifestada aos principados e potestades nos céus,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 11,
+  "texto": "Segundo o eterno propósito que fez em Cristo Jesus nosso Senhor:"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 12,
+  "texto": "No qual temos ousadia e acesso com confiança, pela fé nele."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 13,
+  "texto": "Portanto vos peço que não desfaleçais nas minhas tribulações por vós, que são a vossa glória."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 14,
+  "texto": "Por causa disto me ponho de joelhos perante o Pai de nosso Senhor Jesus Cristo,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 15,
+  "texto": "Do qual toda a família nos céus e na terra toma o nome."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 16,
+  "texto": "Para que, segundo as riquezas da sua glória, vos conceda que sejais corroborados com poder pelo seu Espírito no homem interior;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 17,
+  "texto": "Para que Cristo habite pela fé nos vossos corações; para que, estando arraigados e fundados em amor,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 18,
+  "texto": "Possais perfeitamente compreender, com todos os santos, qual seja a largura, e o comprimento, e a altura, e a profundidade,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 19,
+  "texto": "E conhecer o amor de Cristo, que excede todo o entendimento, para que sejais cheios de toda a plenitude de Deus."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 20,
+  "texto": "Ora, àquele que é poderoso para fazer tudo muito mais abundantemente do que pedimos ou pensamos, segundo o poder que em nós opera,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 3,
+  "vers": 21,
+  "texto": "A esse glória na igreja, por Jesus Cristo, em todas as gerações, para todo o sempre. Amém."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 1,
+  "texto": "Rogo-vos, pois, eu, o preso do Senhor, que andeis como é digno da vocação com que sois chamados,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 2,
+  "texto": "Com toda a humildade e mansidão, com longanimidade, suportando-vos uns aos outros em amor,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 3,
+  "texto": "Procurando guardar a unidade de Espírito pelo vínculo da paz."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 4,
+  "texto": "Há um só corpo e um só Espírito, como também fostes chamados em uma só esperança da vossa vocação;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 5,
+  "texto": "Um só Senhor, uma só fé, um só batismo;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 6,
+  "texto": "Um só Deus e Pai de todos, o qual é sobre todos, e por todos e em todos."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 7,
+  "texto": "Porém a graça é dada a cada um de nós segundo a medida do dom de Cristo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 8,
+  "texto": "Pelo que diz: Subindo ao alto, levou cativo o cativeiro, e deu dons aos homens."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 9,
+  "texto": "Ora, isto, que subiu, que é, senão que também antes tinha descido às partes mais baixas da terra?"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 10,
+  "texto": "Aquele que desceu é também o mesmo que subiu acima de todos os céus, para cumprir todas as coisas."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 11,
+  "texto": "E ele mesmo deu uns para apóstolos, e outros para profetas, e outros para evangelistas, e outros para pastores e doutores,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 12,
+  "texto": "Para aperfeiçoamento dos santos, para obra do ministério, para edificação do corpo de Cristo;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 13,
+  "texto": "Até que todos cheguemos à unidade da fé, e ao conhecimento do Filho de Deus, a varão perfeito, à medida da estatura completa de Cristo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 14,
+  "texto": "Para que não sejamos mais meninos, inconstantes, levados em roda de todo o vento de doutrina, pelo engano dos homens que com astúcia enganam fraudulosamente."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 15,
+  "texto": "Antes, seguindo a verdade em caridade, cresçamos em tudo naquele que é a cabeça, Cristo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 16,
+  "texto": "Do qual todo o corpo, bem ajustado, e ligado pelo que todas as juntas lhe subministram, segundo a operação de cada parte na sua medida, tome aumento do corpo, para sua edificação em amor."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 17,
+  "texto": "De modo que digo isto, e testifico no Senhor, para que não andeis mais como andam também os outros gentios, na vaidade do seu sentido,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 18,
+  "texto": "Entenebrecidos no entendimento, separados da vida de Deus pela ignorância que há neles, pela dureza do seu coração:"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 19,
+  "texto": "Os quais, havendo perdido todo o sentimento, se entregaram à dissolução, para com avidez cometerem toda a impureza."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 20,
+  "texto": "Mas vós não aprendestes assim a Cristo,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 21,
+  "texto": "Se é que o tendes ouvido, e nele fostes ensinados, como a verdade está, em Jesus;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 22,
+  "texto": "Que, quanto ao trato passado vos despojeis do velho homem, que se corrompe pelas concupiscências do engano;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 23,
+  "texto": "E vos renoveis no espírito do vosso sentido;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 24,
+  "texto": "E vos vistais do novo homem, que segundo Deus é criado em verdadeira justiça e santidade."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 25,
+  "texto": "Pelo que deixai a mentira, e falai a verdade cada um com o seu próximo; porque somos membros uns dos outros."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 26,
+  "texto": "Irai-vos, e não pequeis; não se ponha o sol sobre a vossa ira."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 27,
+  "texto": "Não deis lugar ao diabo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 28,
+  "texto": "Aquele que furtava, não furte mais; antes trabalhe, obrando com suas mãos o que é bom, para que tenha que repartir com o que tiver necessidade."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 29,
+  "texto": "Não saia da vossa boca nenhuma palavra torpe, mas só a que for boa para utilidade da edificação, para que dê graça aos que a ouvem."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 30,
+  "texto": "E não entristeçais o Espírito Santo de Deus, no qual estais selados para o dia da redenção."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 31,
+  "texto": "Toda a amargura, e ira, e cólera, e gritaria, e blasfêmias e toda a malícia seja tirada de entre vós."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 4,
+  "vers": 32,
+  "texto": "Antes sede uns para com os outros benignos, misericordiosos, perdoando-vos uns aos outros, como também Deus vos perdoou em Cristo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 1,
+  "texto": "Sede pois imitadores de Deus, como filhos amados;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 2,
+  "texto": "E andai em amor, como também Cristo nos amou, e se entregou a si mesmo por nós, em oferta e sacrifício a Deus, em cheiro suave."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 3,
+  "texto": "Mas a fornicação, e toda a imundícia ou avareza, nem ainda se nomeie entre vós, como convém a santos;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 4,
+  "texto": "Nem torpezas, nem parvoíces, nem chocarrices, que não convêm; mas antes ações de graças."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 5,
+  "texto": "Porque bem sabeis isto: que nenhum fornicário, ou imundo, ou avarento, que é idólatra, tem herança no reino de Cristo e de Deus."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 6,
+  "texto": "Ninguém vos engane com palavras vãs; porque por estas coisas vem a ira de Deus sobre os filhos da desobediência."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 7,
+  "texto": "Portanto não sejais seus companheiros."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 8,
+  "texto": "Porque de antes éreis trevas, mas agora sois luz no Senhor: andai como filhos da luz"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 9,
+  "texto": "(Porque o fruto do Espírito consiste em toda a bondade, e justiça e verdade);"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 10,
+  "texto": "Aprovando o que é agradável ao Senhor."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 11,
+  "texto": "E não comuniqueis com as obras infrutuosas das trevas, mas antes condenai-as."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 12,
+  "texto": "Porque o que eles fazem em oculto até dizê-lo é coisa torpe."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 13,
+  "texto": "Mas todas estas coisas se manifestam sendo condenadas pela luz, porque tudo o que se manifesta é luz."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 14,
+  "texto": "Pelo que diz: Desperta, tu que dormes, e levanta-te de entre os mortos, e Cristo te esclarecerá."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 15,
+  "texto": "Portanto, vede como andais prudentemente, não como néscios, mas como sábios,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 16,
+  "texto": "Remindo o tempo; porque os dias são maus."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 17,
+  "texto": "Pelo que não sejais insensatos, mas entendei qual seja a vontade do Senhor."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 18,
+  "texto": "E não vos embriagueis com vinho, em que há dissolução, mas enchei-vos do Espírito;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 19,
+  "texto": "Falando entre vós em salmos, e hinos, e cânticos espirituais: cantando e salmodiando ao Senhor no vosso coração:"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 20,
+  "texto": "Dando sempre graças por todas as coisas a nosso Deus e Pai, em nome de nosso Senhor Jesus Cristo:"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 21,
+  "texto": "Sujeitando-vos uns aos outros no temor de Deus."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 22,
+  "texto": "Vós, mulheres, sujeitai-vos a vossos próprios maridos, como ao Senhor;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 23,
+  "texto": "Porque o marido é a cabeça da mulher, como também Cristo a cabeça da igreja: e ele é o salvador do corpo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 24,
+  "texto": "De modo que, assim como a igreja está sujeita a Cristo, assim também as mulheres estejam em tudo sujeitas a seus próprios maridos."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 25,
+  "texto": "Vós, maridos, amai as vossas próprias mulheres, como também Cristo amou a igreja, e a si mesmo se entregou por ela,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 26,
+  "texto": "Para a santificar, purificando-a com a lavagem da água, pela palavra,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 27,
+  "texto": "Para a apresentar a si mesmo igreja gloriosa, que não tivesse mácula, nem ruga, nem coisa semelhante, mas que fosse santa e irrepreensível."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 28,
+  "texto": "Assim devem os maridos amar a suas próprias mulheres, como a seus próprios corpos. Quem ama a sua própria mulher, ama-se a si mesmo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 29,
+  "texto": "Porque nunca ninguém aborreceu a sua própria carne; antes a alimenta e sustenta, como também o Senhor à igreja;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 30,
+  "texto": "Porque somos membros do seu corpo, da sua carne, e dos seus ossos."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 31,
+  "texto": "Por isso deixará o homem seu pai e sua mãe, e se ajuntará com sua mulher; e serão dois numa carne."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 32,
+  "texto": "Grande é este mistério: digo, porém, isto de Cristo e da igreja."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 5,
+  "vers": 33,
+  "texto": "Assim também vós cada um em particular ame a sua própria mulher como a si mesmo, e a mulher reverencie o marido."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 1,
+  "texto": "Vós, filhos, sede obedientes a vossos pais no Senhor, porque isto é justo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 2,
+  "texto": "Honra a teu pai e a tua mãe, que é o primeiro mandamento com promessa,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 3,
+  "texto": "Para que te vá bem, e vivas muito tempo sobre a terra."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 4,
+  "texto": "E vós, pais, não provoqueis a ira a vossos filhos, mas criai-os na doutrina e admoestação do Senhor."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 5,
+  "texto": "Vós, servos, obedecei a vossos senhores segundo a carne, com temor e tremor, na sinceridade de vosso coração, como a Cristo;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 6,
+  "texto": "Não servindo à vista, como agradando a homens, mas como servos de Cristo, fazendo de coração a vontade de Deus,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 7,
+  "texto": "Servindo de boa vontade ao Senhor, e não aos homens."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 8,
+  "texto": "Sabendo que cada um receberá do Senhor todo o bem que fizer, seja servo, seja livre."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 9,
+  "texto": "E vós senhores, fazei o mesmo para com eles, deixando as ameaças, sabendo também que o Senhor deles e vosso está no céu, e que para com ele não há acepção de pessoas."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 10,
+  "texto": "No demais, irmãos meus, fortalecei-vos no Senhor e na força do seu poder."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 11,
+  "texto": "Revesti-vos de toda a armadura de Deus, para que possais estar firmes contra as astutas ciladas do diabo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 12,
+  "texto": "Porque não temos que lutar contra a carne e o sangue, mas sim contra os principados, contra as potestades, contra os príncipes das trevas deste século, contra as malícias espirituais nos ares."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 13,
+  "texto": "Portanto tomai toda a armadura de Deus, para que possais resistir no dia mau, e, havendo feito tudo, ficar firmes."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 14,
+  "texto": "Estai pois firmes, tendo cingidos os vossos lombos com a verdade, e vestidos com a couraça da justiça;"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 15,
+  "texto": "E calçados os pés com a preparação do evangelho da paz:"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 16,
+  "texto": "Tomando sobretudo o escudo da fé, com o qual possais apagar todos os dardos inflamados do maligno."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 17,
+  "texto": "Tomai também o capacete da salvação, e a espada do Espírito, que é a palavra de Deus:"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 18,
+  "texto": "Orando em todo o tempo com toda a oração e súplica em espírito, e vigiando nisto com toda a perseverança e súplica por todos os santos,"
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 19,
+  "texto": "E por mim; para que me seja dada, no abrir da minha boca, a palavra com confiança, para fazer notório o mistério do evangelho."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 20,
+  "texto": "Pelo qual sou embaixador em cadeias; para que possa falar dele livremente, como me convém falar."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 21,
+  "texto": "Ora, para que vós também possais saber os meus negócios, e o que eu faço, Tíquico, irmão amado, e fiel ministro do Senhor, vos informará de tudo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 22,
+  "texto": "O qual vos enviei para o mesmo fim, para que saibais os nossos negócios, e ele console os vossos corações."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 23,
+  "texto": "Paz seja com os irmãos, e caridade com fé da parte de Deus Pai e da do Senhor Jesus Cristo."
+ },
+ {
+  "livro": "Efésios",
+  "cap": 6,
+  "vers": 24,
+  "texto": "A graça seja com todos os que amam a nosso Senhor Jesus Cristo em sinceridade. Amém."
+ }
+]

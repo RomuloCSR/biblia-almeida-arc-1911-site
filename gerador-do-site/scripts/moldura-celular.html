@@ -1,0 +1,5 @@
+<!DOCTYPE html>
+<!-- Só para capturas: o Edge headless não abre janela com menos de ~500 px,
+     então a página entra num iframe de 390x844 (tela de celular). Não vai para o site. -->
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}iframe{border:0;width:390px;height:844px;display:block}</style></head>
+<body><iframe id="f"></iframe><script>document.getElementById("f").src=decodeURIComponent(location.search.slice(1));</script></body></html>

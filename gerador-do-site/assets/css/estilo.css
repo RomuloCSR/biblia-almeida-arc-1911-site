@@ -1,0 +1,203 @@
+/* Bíblia Almeida ARC-1911 — site (edição 11/2026)
+   Layout copiado do Android APK (activity_main.xml): topo, barra AT | Livro | Cap.,
+   texto 18 px com entrelinha 1.35 e margens 18 px, barra de baixo ‹ Ant. | A− | A+ | Próx. ›.
+   Paleta "Padrão" = EXATAMENTE o visual do Android APK (dono, 01/12/2026):
+     activity_main.xml: fundo #FAF8F5, topo #2C3E50, título #FFFFFF, linha da edição #F7DC6F,
+     "Livro • Capítulo" #EAECEE, barras #EAECEE, texto #1C2833.
+     colors.xml/themes.xml: botões colorPrimary purple_500 #6200EE com texto branco;
+     tema noturno (values-night): botões purple_200 #BB86FC com texto preto; barra de status purple_700 #3700B3.
+     No APK o tema noturno só troca os botões: fundo, topo, barras e texto são fixos no layout.
+   Outras paletas pedidas pelo dono: Azul, Vinho e Verde, cada uma com
+   modo Claro e Escuro. Para mudar cores, mude só as variáveis abaixo.
+   --topo: fundo do topo; --cor: botões; --cor-texto: texto sobre --cor; --cor-forte: botões do topo. */
+:root {
+  --topo: #2C3E50;
+  --cor: #6200EE; --cor-texto: #FFFFFF; --cor-forte: #3700B3; --cor-hover: #4B00C2;
+  --ouro: #F7DC6F; --topo-sub: #EAECEE;
+  --barra: #EAECEE; --papel: #FAF8F5; --texto: #1C2833; --destaque: #6200EE;
+  --sombra: rgba(0, 0, 0, 0.18); --foco: #1C2833; --marca: rgba(98, 0, 238, 0.12);
+  --fonte-base: 18px;
+  --fonte-ui: Roboto, "Segoe UI", "Noto Sans", "Ubuntu", system-ui, sans-serif;
+}
+[data-cor="azul"]  { --topo: #0D47A1; --cor: #0D47A1; --cor-forte: #002171; --cor-hover: #0A3A85; --destaque: #0D47A1; --marca: rgba(13, 71, 161, 0.12); }
+[data-cor="vinho"] { --topo: #7B1E3C; --cor: #7B1E3C; --cor-forte: #4F0F25; --cor-hover: #651830; --destaque: #7B1E3C; --marca: rgba(123, 30, 60, 0.12); }
+[data-cor="verde"] { --topo: #1B5E20; --cor: #1B5E20; --cor-forte: #003300; --cor-hover: #164D1A; --destaque: #1B5E20; --marca: rgba(27, 94, 32, 0.12); }
+
+/* Modo escuro: botões na cor clara (como o tema noturno do APK: purple_200 com texto preto),
+   topo na cor forte. */
+[data-modo="escuro"] {
+  --barra: #24272C; --papel: #1B1D21; --texto: #E6E6E6; --sombra: rgba(0, 0, 0, 0.5);
+  --foco: #F7DC6F; --cor-texto: #000000;
+  --cor: #BB86FC; --cor-hover: #D3B3FD; --cor-forte: #3700B3; --destaque: #BB86FC;
+  --marca: rgba(187, 134, 252, 0.18);
+}
+/* Padrão escuro = tema noturno do APK: só os botões mudam (#BB86FC, texto preto); o resto fica
+   como no layout do APK. Títulos e contornos ficam no roxo #6200EE, porque #BB86FC sobre #FAF8F5
+   não tem contraste. */
+[data-modo="escuro"][data-cor="padrao"] {
+  --barra: #EAECEE; --papel: #FAF8F5; --texto: #1C2833; --sombra: rgba(0, 0, 0, 0.18);
+  --foco: #1C2833; --destaque: #6200EE;
+}
+[data-modo="escuro"][data-cor="azul"]  { --cor: #90CAF9; --cor-hover: #BBDEFB; --cor-forte: #0D47A1; --destaque: #90CAF9; --marca: rgba(144, 202, 249, 0.18); }
+[data-modo="escuro"][data-cor="vinho"] { --cor: #F2A7BD; --cor-hover: #F8C8D6; --cor-forte: #7B1E3C; --destaque: #F2A7BD; --marca: rgba(242, 167, 189, 0.18); }
+[data-modo="escuro"][data-cor="verde"] { --cor: #A5D6A7; --cor-hover: #C8E6C9; --cor-forte: #1B5E20; --destaque: #A5D6A7; --marca: rgba(165, 214, 167, 0.18); }
+
+@media (min-width: 700px) { :root { --fonte-base: 20px; } }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  font-family: var(--fonte-ui); background: var(--papel); color: var(--texto);
+  line-height: 1.5;
+}
+p { margin: 0; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+.topo :focus-visible { outline-color: var(--ouro); }
+
+.pular {
+  position: absolute; left: 8px; top: -60px; z-index: 30;
+  background: var(--cor); color: var(--cor-texto); padding: 10px 14px; border-radius: 8px;
+}
+.pular:focus { top: 8px; }
+
+/* ---------- Barra de data e hora (igual ao biblialivre.app.br, 03/12/2026) ---------- */
+.data-hora {
+  min-height: 2rem; box-sizing: border-box; padding: .35rem 8px; text-align: center;
+  background: var(--barra); color: var(--texto); border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  font-family: var(--fonte-ui); font-size: 14px; line-height: 1.3;
+}
+
+/* ---------- Banner roxo do Quiz Bíblico (#6200EE claro / #BB86FC escuro, 03/12/2026) ---------- */
+.banner-quiz {
+  display: block; background: #6200EE; color: #FFFFFF; text-decoration: none; text-align: center;
+  padding: 10px 16px; font-family: var(--fonte-ui); font-size: 15px; line-height: 1.4; text-wrap: balance;
+}
+.banner-quiz:hover { text-decoration: underline; }
+.banner-quiz:focus-visible { outline: 3px solid var(--ouro); outline-offset: -3px; }
+[data-modo="escuro"] .banner-quiz { background: #BB86FC; color: #000000; }
+
+/* ---------- Topo (APK: 16 px dos lados, 12 px em cima e embaixo) ---------- */
+.topo {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--topo); color: #FFFFFF; padding: 12px 10px 12px 16px;
+}
+.topo .logo { flex: none; display: block; width: 44px; height: 44px; border-radius: 10px; margin-right: 4px; }
+.topo .logo img { display: block; width: 44px; height: 44px; border-radius: 10px; }
+.topo .info { flex: 1; min-width: 0; }
+.topo .marca { font-size: 18px; font-weight: 700; }
+.topo .marca a { color: inherit; text-decoration: none; }
+.topo .edicao { color: var(--ouro); font-size: 12px; font-weight: 700; margin-top: 2px; }
+.topo .onde { color: var(--topo-sub); font-size: 13px; margin-top: 3px; }
+.topo .icone, .topo .botao.icone {
+  background: rgba(255, 255, 255, 0.16); color: #FFFFFF;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+}
+.topo .icone:hover { background: rgba(255, 255, 255, 0.28); }
+/* Padrão: o botão (i) do APK é um botão roxo comum (colorPrimary). */
+[data-cor="padrao"] .topo .icone, [data-cor="padrao"] .topo .botao.icone {
+  background: var(--cor); color: var(--cor-texto); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+[data-cor="padrao"] .topo .icone:hover { background: var(--cor-hover); }
+.amostra {
+  display: inline-block; width: 20px; height: 20px; border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  background: conic-gradient(#6200EE 0 25%, #0D47A1 0 50%, #7B1E3C 0 75%, #1B5E20 0);
+}
+
+/* ---------- Botões (cor da paleta, 44 px, maiúsculas, como no APK) ---------- */
+.botao, button {
+  font: inherit; border: 0; cursor: pointer; border-radius: 6px;
+  background: var(--cor); color: var(--cor-texto); text-decoration: none;
+  min-height: 44px; min-width: 44px; padding: 0 8px; font-weight: 700; letter-spacing: .5px;
+  font-size: 13px; box-shadow: 0 1px 3px var(--sombra);
+  display: inline-flex; align-items: center; justify-content: center; text-align: center;
+  transition: background .12s, transform .06s; text-wrap: balance; gap: .4em;
+}
+.botao:hover, button:hover { background: var(--cor-hover); }
+.botao:active, button:active { transform: scale(.97); }
+.botao.contorno {
+  background: transparent; color: var(--destaque); box-shadow: inset 0 0 0 2px var(--destaque);
+}
+.botao.contorno:hover { background: var(--marca); }
+.botao.ativo { background: var(--papel); color: var(--texto); box-shadow: inset 0 0 0 2px var(--destaque); cursor: default; }
+.botao.desligado { opacity: .4; cursor: default; box-shadow: none; }
+.icone { width: 44px; padding: 0; font-size: 19px; flex: none; }
+.info-i {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; border: 2px solid currentColor; border-radius: 50%;
+  font-size: 14px; font-weight: 700; font-family: Georgia, serif; line-height: 1;
+}
+.js-so { display: none; }
+.js .js-so { display: inline-flex; }
+
+/* ---------- Barra de seleção: AT | Livro | Cap. (pesos .75 / 1.85 / 1 do APK) ---------- */
+.seletores, .barra-baixo { display: flex; gap: 4px; background: var(--barra); }
+.seletores { padding: 8px; }
+.seletores .botao { flex: 1; text-transform: uppercase; min-width: 0; }
+.seletores .botao:nth-child(1) { flex: .75; }
+.seletores .botao:nth-child(2) { flex: 1.85; }
+.seletores .botao:only-child { flex: 0 1 auto; }
+
+/* ---------- Barra de baixo (APK: padding 6 px, pesos 1.15 / .75 / .75 / 1.15) ---------- */
+.barra-baixo { padding: 6px; position: sticky; bottom: 0; z-index: 5; }
+.barra-baixo > * { flex: 1; text-transform: uppercase; font-size: 12px; min-width: 44px; padding: 0 2px; }
+.barra-baixo .ant, .barra-baixo .prox { flex: 1.15; }
+.barra-baixo .meio { flex: .75; }
+
+/* ---------- Leitura (APK: 18 px dos lados, 14 px em cima, entrelinha 1.35) ---------- */
+main { flex: 1; width: 100%; max-width: 52em; margin: 0 auto; padding: 14px 18px 24px; }
+h1 { font-size: 1.3rem; margin: 2px 0 12px; }
+h2 { font-size: 1.1rem; margin: 20px 0 10px; }
+.leitura h1 { color: var(--destaque); }
+.texto { font-size: var(--fonte, var(--fonte-base)); line-height: 1.35; }
+.texto p { margin: 0 0 1em; }
+.texto p:target { background: var(--marca); border-radius: 4px; }
+.js .texto p { cursor: pointer; border-radius: 4px; }
+.texto p.marcado { background: var(--marca); box-shadow: -4px 0 0 var(--destaque); }
+
+/* Aviso rápido "Copiado" (como o Toast do APK) */
+#aviso {
+  position: fixed; left: 50%; bottom: 72px; transform: translateX(-50%); z-index: 20;
+  background: #1C2833; color: #FFFFFF; padding: 10px 18px; border-radius: 999px;
+  font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none;
+}
+#aviso.visivel { opacity: .95; }
+.texto .num { font-weight: 400; }
+
+/* ---------- Grades de livros e capítulos ---------- */
+.destaque { color: var(--destaque); font-weight: 700; font-size: 1.05rem; }
+.dica { opacity: .85; margin-bottom: 10px; }
+.grade { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.grade .botao { width: 100%; font-size: 14px; letter-spacing: .2px; }
+.grade.livros { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+.grade.caps { grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); }
+
+/* ---------- Sobre ---------- */
+.sobre p, .sobre ul { margin: 0 0 14px; line-height: 1.6; }
+.acoes { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 16px; }
+
+/* ---------- Rodapé (padrão dos sites do dono: só os apps ARC-1911) ---------- */
+.rodape {
+  background: var(--barra); padding: 18px 16px 22px; text-align: center;
+  margin-top: clamp(1rem, .5rem + 1vw, 1.5rem); font-size: 14.5px;
+}
+.rodape p { margin: 0 0 12px; }
+.rodape .botao { padding: 0 14px; }
+.rodape-titulo { font-weight: 700; }
+/* 3 botões dos apps: mesma largura, numa linha, no celular e no PC (dono, 01/12/2026) */
+.rodape-apps {
+  list-style: none; margin: 0 auto 12px; padding: 0; max-width: 34rem;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;
+}
+.rodape-apps .botao { width: 100%; padding: 0 6px; }
+@media (max-width: 300px) { .rodape-apps { grid-template-columns: 1fr; } }
+.rodape-aberto { opacity: .85; }
+
+@media (max-width: 520px) {
+  .botao, button { font-size: 12px; padding: 0 4px; letter-spacing: .3px; }
+  .topo .marca { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .botao, button { transition: none; }
+}
